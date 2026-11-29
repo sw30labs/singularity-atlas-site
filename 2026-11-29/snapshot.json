@@ -1,0 +1,290 @@
+{
+  "generated_utc": "2026-11-29T12:00:06.270166+00:00",
+  "generated_et": "2026-11-29 07:00 EST",
+  "si": 14.6,
+  "epoch": "Slow Takeoff",
+  "n_stories_24h": 14,
+  "countdown": {
+    "days": 6607,
+    "years": 18.09,
+    "target": "2045-01-01"
+  },
+  "vectors": {
+    "capability": {
+      "label": "Capability",
+      "score": 6.5,
+      "blurb": "Frontier models, benchmarks, reasoning",
+      "color": "#00e5ff"
+    },
+    "compute": {
+      "label": "Compute",
+      "score": 0.0,
+      "blurb": "Chips, fabs, datacenters, energy",
+      "color": "#ff6d00"
+    },
+    "capital": {
+      "label": "Capital",
+      "score": 7.6,
+      "blurb": "Funding, valuations, revenue, M&A",
+      "color": "#ffd600"
+    },
+    "embodiment": {
+      "label": "Embodiment",
+      "score": 0.0,
+      "blurb": "Robots, humanoids, drones, autonomy",
+      "color": "#00e676"
+    },
+    "agency": {
+      "label": "Agency",
+      "score": 0.0,
+      "blurb": "Agents, tool use, open weights, self-improvement",
+      "color": "#d500f9"
+    },
+    "security": {
+      "label": "Security",
+      "score": 7.1,
+      "blurb": "Safety, alignment, cyber, regulation",
+      "color": "#ff1744"
+    },
+    "space": {
+      "label": "Space",
+      "score": 37.3,
+      "blurb": "Launches, orbital compute, the frontier up",
+      "color": "#2979ff"
+    },
+    "culture": {
+      "label": "Culture",
+      "score": 33.2,
+      "blurb": "Society metabolizing the change",
+      "color": "#ffab91"
+    }
+  },
+  "graph": {
+    "stories": 6119,
+    "entities": 157,
+    "briefs": 93,
+    "edges": 15502
+  },
+  "brief": {
+    "date": "2026-11-29",
+    "model": "heuristic",
+    "n_items": 14,
+    "text": "# Welcome to November 29, 2026\n\nThe Singularity Index reads **14.6/100** \u2014 Slow Takeoff. 6607 days to 2045-01-01. 14 signals crossed the wire in the last cycle.\n\n[Falcon 9 Block 5 | Cygnus CRS-2 NG-25 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-380 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-132 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | CHORUS \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/) \u2014 *Launch Library* \u00b7 space\n\n[Samsung is testing a feature that changes the angle of photos you\u2019ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) \u2014 *The Verge AI* \u00b7 capital, culture\n\n[UAE AI safety guidelines : Seven types of data students should never share](https://gulfnews.com/uae/education/uae-schools-seven-types-of-information-students-should-never-share-with-ai-tools-1.500764823) \u2014 *GDELT AI press* \u00b7 security, culture\n\n[Long March 6C | 4 satellites \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/13270554-4bdb-42ae-916f-1bb54492204f/) \u2014 *Launch Library* \u00b7 space\n\n[Musk , Google \u0131n yapay zeka i\u00e7in SpaceXten kapasite kiralamaya ilgi duydu\u011funu s\u00f6yledi](https://www.haberler.com/guncel/musk-google-in-yapay-zeka-icin-spacex-ten-kapasite-20472654-haberi/) \u2014 *GDELT AI press* \u00b7 culture\n\n[Google \u0131n yapay zeka politikas\u0131na okullardan rest : Yapay zeka \u00f6zetleri engellendi](https://www.milliyet.com.tr/teknoloji/googlein-yapay-zeka-politikasina-okullardan-rest-googlein-yapay-zeka-ozetleri-engellendi-7710289) \u2014 *GDELT AI press* \u00b7 culture\n\n[Trump advocates replacing term Artificial Intelligence with Superintelligence](https://www.trend.az/world/us/4251895.html) \u2014 *GDELT AI press* \u00b7 culture, capability\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-11-29T11:00:45.417829+00:00"
+  },
+  "feeds": {
+    "verge-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-11-29T11:45:08.303051+00:00",
+      "error": null
+    },
+    "arxiv-cs-lg": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-11-29T11:45:09.698121+00:00",
+      "error": null
+    },
+    "arxiv-cs-ai": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-11-29T11:45:09.425967+00:00",
+      "error": null
+    },
+    "launches": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-11-29T11:45:15.011090+00:00",
+      "error": null
+    },
+    "ars": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-11-29T11:45:08.273766+00:00",
+      "error": null
+    },
+    "arxiv-cs-cl": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-11-29T11:45:09.399591+00:00",
+      "error": null
+    },
+    "mit-tr-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-11-29T11:45:08.196265+00:00",
+      "error": null
+    },
+    "interconnects": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-11-29T11:45:08.600826+00:00",
+      "error": null
+    },
+    "import-ai": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-11-29T11:45:09.667377+00:00",
+      "error": null
+    },
+    "openai": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-11-29T11:45:09.338968+00:00",
+      "error": null
+    },
+    "deepmind": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-11-29T11:45:09.794905+00:00",
+      "error": null
+    },
+    "venturebeat-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-11-29T11:45:08.275062+00:00",
+      "error": "temporarily unavailable"
+    },
+    "arxiv-cs-ro": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-11-29T11:45:09.376462+00:00",
+      "error": null
+    },
+    "hn-ai": {
+      "ok": true,
+      "items": 71,
+      "last_fetch": "2026-11-29T11:45:15.965873+00:00",
+      "error": null
+    },
+    "gdelt-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-11-29T11:45:40.106923+00:00",
+      "error": "temporarily unavailable"
+    }
+  },
+  "convergence": [
+    {
+      "name": "Google",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 3,
+      "heat": 17.194000000000003
+    },
+    {
+      "name": "Google DeepMind",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 13.302
+    },
+    {
+      "name": "Microsoft",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 13.302
+    },
+    {
+      "name": "OpenAI",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 13.302
+    },
+    {
+      "name": "Claude",
+      "type": "model",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 13.302
+    },
+    {
+      "name": "Perplexity",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 13.302
+    },
+    {
+      "name": "Rocket Lab",
+      "type": "org",
+      "vecs": [
+        "space",
+        "embodiment"
+      ],
+      "stories": 4,
+      "heat": 13.494
+    },
+    {
+      "name": "BlackSky",
+      "type": "org",
+      "vecs": [
+        "space",
+        "embodiment"
+      ],
+      "stories": 1,
+      "heat": 5.13
+    },
+    {
+      "name": "Gen-3",
+      "type": "tech",
+      "vecs": [
+        "space",
+        "embodiment"
+      ],
+      "stories": 1,
+      "heat": 5.13
+    },
+    {
+      "name": "Samsung",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 4.606
+    }
+  ],
+  "last_ingest": {
+    "stats": {
+      "fetched": 269,
+      "new": 0,
+      "persisted": 0,
+      "launches_retired": 0
+    },
+    "si": 14.6,
+    "brief_model": null,
+    "errors": [
+      "venturebeat-ai: temporarily unavailable",
+      "gdelt-ai: temporarily unavailable"
+    ]
+  }
+}
