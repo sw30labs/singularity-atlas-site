@@ -1,298 +1,322 @@
 {
-  "generated_utc": "2026-11-30T12:00:06.410354+00:00",
-  "generated_et": "2026-11-30 07:00 EST",
-  "si": 15.9,
-  "epoch": "Slow Takeoff",
-  "n_stories_24h": 19,
+  "generated_utc": "2026-12-01T00:21:55.934266+00:00",
+  "generated_et": "2026-11-30 19:21 EST",
+  "si": 41.9,
+  "epoch": "Point of Inflexion",
+  "n_stories_24h": 30,
   "countdown": {
-    "days": 6606,
-    "years": 18.09,
+    "days": 6605,
+    "years": 18.08,
     "target": "2045-01-01"
   },
   "vectors": {
     "capability": {
       "label": "Capability",
-      "score": 6.9,
+      "score": 45.4,
       "blurb": "Frontier models, benchmarks, reasoning",
       "color": "#00e5ff"
     },
     "compute": {
       "label": "Compute",
-      "score": 8.5,
+      "score": 37.6,
       "blurb": "Chips, fabs, datacenters, energy",
       "color": "#ff6d00"
     },
     "capital": {
       "label": "Capital",
-      "score": 8.5,
+      "score": 42.5,
       "blurb": "Funding, valuations, revenue, M&A",
       "color": "#ffd600"
     },
     "embodiment": {
       "label": "Embodiment",
-      "score": 0.0,
+      "score": 9.3,
       "blurb": "Robots, humanoids, drones, autonomy",
       "color": "#00e676"
     },
     "agency": {
       "label": "Agency",
-      "score": 0.0,
+      "score": 34.0,
       "blurb": "Agents, tool use, open weights, self-improvement",
       "color": "#d500f9"
     },
     "security": {
       "label": "Security",
-      "score": 0.0,
+      "score": 26.1,
       "blurb": "Safety, alignment, cyber, regulation",
       "color": "#ff1744"
     },
     "space": {
       "label": "Space",
-      "score": 34.1,
+      "score": 33.8,
       "blurb": "Launches, orbital compute, the frontier up",
       "color": "#2979ff"
     },
     "culture": {
       "label": "Culture",
-      "score": 45.1,
+      "score": 61.2,
       "blurb": "Society metabolizing the change",
       "color": "#ffab91"
     }
   },
   "graph": {
-    "stories": 6305,
+    "stories": 6328,
     "entities": 157,
-    "briefs": 94,
-    "edges": 15861
+    "briefs": 95,
+    "edges": 15940
   },
   "brief": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "model": "heuristic",
     "n_items": 14,
-    "text": "# Welcome to November 30, 2026\n\nThe Singularity Index reads **15.9/100** \u2014 Slow Takeoff. 6606 days to 2045-01-01. 19 signals crossed the wire in the last cycle.\n\n[Falcon 9 Block 5 | USSF-380 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/) \u2014 *Launch Library* \u00b7 space\n\n[Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) \u2014 *The Verge AI* \u00b7 culture, capital, compute\n\n[Falcon 9 Block 5 | NROL-132 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | CHORUS \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/) \u2014 *Launch Library* \u00b7 space\n\n[AI learns from us. How can we learn from AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/) \u2014 *MIT Tech Review AI* \u00b7 capability, culture\n\n[Kuaizhou 11 | Unknown Payload \u2014 ExPace](https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/) \u2014 *Launch Library* \u00b7 space\n\n[Kinetica 1 | Unknown Payload \u2014 CAS Space](https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/) \u2014 *Launch Library* \u00b7 space\n\n[\u0130leti\u015fim Ba\u015fkanl\u0131\u011f\u0131 , Yapay Zeka ve \u0130leti\u015fim Forumu d\u00fczenleyecek](https://www.dha.com.tr/gundem/iletisim-baskanligi-yapay-zeka-ve-iletisim-forumu-duzenleyecek-2990884) \u2014 *GDELT AI press* \u00b7 culture\n\n[\ubc18\ubcf5 \ucd94\ucc9c\uc73c\ub85c \uc120\ud0dd \uace4\ub780 \uacaa\uc5b4 39 %\u2026 \uc18c\ube44\uc790 AI \uc5ed\ub7c9 \uc810\uc218 62 . 8\uc810](https://www.hani.co.kr/arti/economy/economy_general/1289727.html) \u2014 *GDELT AI press* \u00b7 culture\n\n\n*Heuristic edition \u2014 local LLM offline.*",
-    "created_at": "2026-11-30T10:45:40.076829+00:00"
+    "text": "# Welcome to December 1, 2026\n\nThe Singularity Index reads **41.9/100** \u2014 Point of Inflexion. 6605 days to 2045-01-01. 30 signals crossed the wire in the last cycle.\n\n[Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/) \u2014 *MIT Tech Review AI* \u00b7 embodiment, capability, culture\n\n[Apple\u2019s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc) \u2014 *The Verge AI* \u00b7 capital, culture\n\n[Falcon 9 Block 5 | USSF-380 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/) \u2014 *Launch Library* \u00b7 space\n\n[Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) \u2014 *The Verge AI* \u00b7 culture, security, capital, compute\n\n[Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) \u2014 *The Verge AI* \u00b7 capital, agency, culture\n\n[OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit) \u2014 *The Verge AI* \u00b7 capital, culture\n\n[Falcon 9 Block 5 | OneWeb 21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/) \u2014 *Launch Library* \u00b7 space\n\n[Anthropic\u2019s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown) \u2014 *The Verge AI* \u00b7 culture, capability, capital\n\n[Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) \u2014 *The Verge AI* \u00b7 culture, capital, compute\n\n[Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/) \u2014 *Ars Technica* \u00b7 culture, compute, agency\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-01T00:01:25.493343+00:00"
   },
   "feeds": {
     "verge-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-11-30T11:45:09.340321+00:00",
+      "last_fetch": "2026-12-01T00:15:08.177577+00:00",
       "error": null
     },
     "arxiv-cs-lg": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-11-30T11:45:08.088509+00:00",
+      "last_fetch": "2026-12-01T00:15:08.209604+00:00",
       "error": null
     },
     "arxiv-cs-ai": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-11-30T11:45:08.041537+00:00",
+      "last_fetch": "2026-12-01T00:15:08.291883+00:00",
       "error": null
     },
     "launches": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-11-30T11:45:09.675256+00:00",
+      "last_fetch": "2026-12-01T00:15:08.373629+00:00",
       "error": null
     },
     "ars": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-11-30T11:45:08.161839+00:00",
+      "last_fetch": "2026-12-01T00:15:09.475920+00:00",
       "error": null
     },
     "arxiv-cs-cl": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-11-30T11:45:08.105444+00:00",
+      "last_fetch": "2026-12-01T00:15:08.356944+00:00",
       "error": null
     },
     "mit-tr-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-11-30T11:45:08.013168+00:00",
+      "last_fetch": "2026-12-01T00:15:08.121530+00:00",
       "error": null
     },
     "interconnects": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-11-30T11:45:09.308135+00:00",
+      "last_fetch": "2026-12-01T00:15:09.418198+00:00",
       "error": null
     },
     "import-ai": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-11-30T11:45:09.059475+00:00",
+      "last_fetch": "2026-12-01T00:15:09.725324+00:00",
       "error": null
     },
     "openai": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-11-30T11:45:08.762403+00:00",
+      "last_fetch": "2026-12-01T00:15:09.101860+00:00",
       "error": null
     },
     "deepmind": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-11-30T11:45:08.829178+00:00",
+      "last_fetch": "2026-12-01T00:15:08.263379+00:00",
       "error": null
     },
     "venturebeat-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-11-30T11:45:08.778282+00:00",
+      "last_fetch": "2026-12-01T00:15:08.143851+00:00",
       "error": "temporarily unavailable"
     },
     "arxiv-cs-ro": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-11-30T11:45:08.060838+00:00",
+      "last_fetch": "2026-12-01T00:15:08.330732+00:00",
       "error": null
     },
     "hn-ai": {
       "ok": true,
       "items": 71,
-      "last_fetch": "2026-11-30T11:45:17.575467+00:00",
+      "last_fetch": "2026-12-01T00:15:18.320722+00:00",
       "error": null
     },
     "gdelt-ai": {
-      "ok": false,
-      "items": 0,
-      "last_fetch": "2026-11-30T11:45:40.004812+00:00",
-      "error": "temporarily unavailable"
+      "ok": true,
+      "items": 40,
+      "last_fetch": "2026-12-01T00:15:28.964415+00:00",
+      "error": null
     }
   },
   "convergence": [
     {
-      "name": "Transformer",
-      "type": "tech",
-      "vecs": [
-        "capability",
-        "agency",
-        "embodiment"
-      ],
-      "stories": 2,
-      "heat": 9.735999999999999
-    },
-    {
-      "name": "Mistral",
+      "name": "Google",
       "type": "org",
       "vecs": [
-        "agency",
         "capability",
-        "compute"
+        "security",
+        "compute",
+        "capital",
+        "agency",
+        "culture"
       ],
-      "stories": 1,
-      "heat": 9.135
+      "stories": 4,
+      "heat": 20.017000000000003
     },
     {
-      "name": "Llama",
-      "type": "model",
+      "name": "OpenAI",
+      "type": "org",
       "vecs": [
+        "security",
         "agency",
         "capability",
-        "compute"
+        "capital",
+        "culture"
       ],
-      "stories": 1,
-      "heat": 9.135
+      "stories": 4,
+      "heat": 24.061
+    },
+    {
+      "name": "Amazon",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "compute",
+        "agency",
+        "capital",
+        "space"
+      ],
+      "stories": 3,
+      "heat": 19.678
     },
     {
       "name": "NVIDIA",
       "type": "org",
       "vecs": [
+        "compute",
         "culture",
-        "capital",
-        "compute"
+        "security",
+        "capital"
       ],
-      "stories": 1,
-      "heat": 8.124
+      "stories": 4,
+      "heat": 28.687999999999995
     },
     {
       "name": "Jensen Huang",
       "type": "person",
       "vecs": [
         "culture",
+        "security",
         "capital",
         "compute"
+      ],
+      "stories": 2,
+      "heat": 19.9
+    },
+    {
+      "name": "Anthropic",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "capital",
+        "capability"
+      ],
+      "stories": 4,
+      "heat": 20.766
+    },
+    {
+      "name": "Yann LeCun",
+      "type": "person",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 9.273
+    },
+    {
+      "name": "Mistral",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 9.273
+    },
+    {
+      "name": "Hugging Face",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "capability",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 9.273
+    },
+    {
+      "name": "Microsoft",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "agency",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.67
+    },
+    {
+      "name": "Dario Amodei",
+      "type": "person",
+      "vecs": [
+        "culture",
+        "capability",
+        "capital"
       ],
       "stories": 1,
       "heat": 8.124
     },
     {
-      "name": "Rocket Lab",
-      "type": "org",
-      "vecs": [
-        "space",
-        "embodiment"
-      ],
-      "stories": 3,
-      "heat": 10.786
-    },
-    {
-      "name": "World Models",
-      "type": "tech",
-      "vecs": [
-        "agency",
-        "capability"
-      ],
-      "stories": 1,
-      "heat": 5.278
-    },
-    {
-      "name": "BlackSky",
-      "type": "org",
-      "vecs": [
-        "space",
-        "embodiment"
-      ],
-      "stories": 1,
-      "heat": 5.13
-    },
-    {
-      "name": "Gen-3",
-      "type": "tech",
-      "vecs": [
-        "space",
-        "embodiment"
-      ],
-      "stories": 1,
-      "heat": 5.13
-    },
-    {
-      "name": "Qwen",
-      "type": "model",
-      "vecs": [
-        "agency",
-        "capability"
-      ],
-      "stories": 1,
-      "heat": 4.97
-    },
-    {
-      "name": "Samsung",
+      "name": "Apple",
       "type": "org",
       "vecs": [
         "capital",
         "culture"
       ],
-      "stories": 1,
-      "heat": 4.606
+      "stories": 2,
+      "heat": 11.636000000000001
     }
   ],
   "last_ingest": {
     "stats": {
-      "fetched": 269,
+      "fetched": 309,
       "new": 0,
       "persisted": 0,
       "launches_retired": 0
     },
-    "si": 15.9,
+    "si": 41.9,
     "brief_model": null,
     "errors": [
-      "venturebeat-ai: temporarily unavailable",
-      "gdelt-ai: temporarily unavailable"
+      "venturebeat-ai: temporarily unavailable"
     ]
   }
 }

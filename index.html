@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Singularity Atlas</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css?v=abceefd07a">
+<link rel="stylesheet" href="/style.css?v=d9a7749509">
 <script src="/vendor/globe.gl.min.js"></script>
-<script src="/static-shim.js?v=e1c8aa3879"></script>
+<script src="/static-shim.js?v=0982ecf8e0"></script>
 </head>
 <body>
 
@@ -150,6 +150,15 @@
         <div id="archive-hits"></div>
       </div>
     </div>
+
+    <div class="panel" id="math-panel">
+      <div class="panel-head"><span class="panel-title">MATH PROBLEMS SOLVED</span>
+        <button id="math-expand" class="panel-btn" type="button" aria-label="Expand the math problems solved chart">EXPAND ⤢</button></div>
+      <div class="panel-body">
+        <div id="math-chart" class="math-chart"><div class="loading">loading feeds…</div></div>
+        <div id="math-foot" class="math-foot"></div>
+      </div>
+    </div>
   </aside>
 
 </main>
@@ -164,6 +173,19 @@
   <div class="drawer-body" id="drawer-body"></div>
 </div>
 
-<script src="/app.js?v=a6d4ddb4db"></script>
+<div id="math-modal" class="math-modal hidden" role="dialog" aria-modal="true" aria-labelledby="math-modal-title">
+  <div class="math-modal-box">
+    <div class="drawer-head">
+      <span id="math-modal-title">MATH PROBLEMS SOLVED · ERDŐS · EPOCH OPEN PROBLEMS · FRONTIERMATH</span>
+      <button id="math-close" class="math-close" type="button" aria-label="close">×</button>
+    </div>
+    <div class="math-modal-body">
+      <div id="math-chart-big" class="math-chart"></div>
+      <div id="math-foot-big" class="math-foot"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/app.js?v=4a3ec8c15e"></script>
 </body>
 </html>
