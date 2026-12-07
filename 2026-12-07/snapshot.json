@@ -1,0 +1,322 @@
+{
+  "generated_utc": "2026-12-07T12:00:07.404233+00:00",
+  "generated_et": "2026-12-07 07:00 EST",
+  "si": 14.7,
+  "epoch": "Slow Takeoff",
+  "n_stories_24h": 9,
+  "countdown": {
+    "days": 6599,
+    "years": 18.07,
+    "target": "2045-01-01"
+  },
+  "milestone": {
+    "gate": 34,
+    "name": "Point of Inflexion",
+    "first_confirmed": "2026-09-11",
+    "status": "confirmed"
+  },
+  "vectors": {
+    "capability": {
+      "label": "Capability",
+      "score": 7.6,
+      "blurb": "Frontier models, benchmarks, reasoning",
+      "color": "#00e5ff"
+    },
+    "compute": {
+      "label": "Compute",
+      "score": 0.0,
+      "blurb": "Chips, fabs, datacenters, energy",
+      "color": "#ff6d00"
+    },
+    "capital": {
+      "label": "Capital",
+      "score": 14.8,
+      "blurb": "Funding, valuations, revenue, M&A",
+      "color": "#ffd600"
+    },
+    "embodiment": {
+      "label": "Embodiment",
+      "score": 0.0,
+      "blurb": "Robots, humanoids, drones, autonomy",
+      "color": "#00e676"
+    },
+    "agency": {
+      "label": "Agency",
+      "score": 8.6,
+      "blurb": "Agents, tool use, open weights, self-improvement",
+      "color": "#d500f9"
+    },
+    "security": {
+      "label": "Security",
+      "score": 0.0,
+      "blurb": "Safety, alignment, cyber, regulation",
+      "color": "#ff1744"
+    },
+    "space": {
+      "label": "Space",
+      "score": 33.5,
+      "blurb": "Launches, orbital compute, the frontier up",
+      "color": "#2979ff"
+    },
+    "culture": {
+      "label": "Culture",
+      "score": 20.4,
+      "blurb": "Society metabolizing the change",
+      "color": "#ffab91"
+    }
+  },
+  "graph": {
+    "stories": 7126,
+    "entities": 157,
+    "briefs": 101,
+    "edges": 17647
+  },
+  "brief": {
+    "date": "2026-12-07",
+    "model": "heuristic",
+    "n_items": 9,
+    "text": "# Welcome to December 7, 2026\n\nThe Singularity Index reads **14.7/100** \u2014 Slow Takeoff. 6599 days to 2045-01-01. 9 signals crossed the wire in the last cycle.\n\n[Falcon 9 Block 5 | NROL-53 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/) \u2014 *Launch Library* \u00b7 space\n\n[Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) \u2014 *The Verge AI* \u00b7 agency, culture, capital\n\n[Falcon 9 Block 5 | OneWeb 21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-xxx (\"TH-4\") \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/) \u2014 *Launch Library* \u00b7 space\n\n[OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) \u2014 *MIT Tech Review AI* \u00b7 culture, capability\n\n[YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) \u2014 *The Verge AI* \u00b7 capital, culture\n\n[Long March 4B | Unknown Payload \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/) \u2014 *Launch Library* \u00b7 space\n\n[Long March 4B | Unknown Payload \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/) \u2014 *Launch Library* \u00b7 space\n\n[Ariane 62 | Metop-SG B1 \u2014 Arianespace](https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-07T11:57:20.541310+00:00"
+  },
+  "feeds": {
+    "verge-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-12-07T11:56:46.646616+00:00",
+      "error": null
+    },
+    "arxiv-cs-lg": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-07T11:56:46.651051+00:00",
+      "error": null
+    },
+    "arxiv-cs-ai": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-07T11:56:46.600794+00:00",
+      "error": null
+    },
+    "launches": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-07T11:56:47.649372+00:00",
+      "error": null
+    },
+    "ars": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-07T11:56:46.676825+00:00",
+      "error": null
+    },
+    "arxiv-cs-cl": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-07T11:56:46.630582+00:00",
+      "error": null
+    },
+    "mit-tr-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-12-07T11:56:46.620085+00:00",
+      "error": null
+    },
+    "interconnects": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-07T11:56:46.920242+00:00",
+      "error": null
+    },
+    "import-ai": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-07T11:56:46.724712+00:00",
+      "error": null
+    },
+    "openai": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-12-07T11:56:46.862104+00:00",
+      "error": null
+    },
+    "deepmind": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-12-07T11:56:46.665910+00:00",
+      "error": null
+    },
+    "venturebeat-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-12-07T11:56:46.653223+00:00",
+      "error": "temporarily unavailable"
+    },
+    "arxiv-cs-ro": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-07T11:56:46.626776+00:00",
+      "error": null
+    },
+    "hn-ai": {
+      "ok": true,
+      "items": 71,
+      "last_fetch": "2026-12-07T11:56:48.519423+00:00",
+      "error": null
+    },
+    "gdelt-ai": {
+      "ok": true,
+      "items": 40,
+      "last_fetch": "2026-12-07T11:57:20.366587+00:00",
+      "error": null
+    }
+  },
+  "convergence": [
+    {
+      "name": "Amazon",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "culture",
+        "capability",
+        "capital",
+        "space"
+      ],
+      "stories": 2,
+      "heat": 14.183
+    },
+    {
+      "name": "OpenAI",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "capability",
+        "agency",
+        "capital"
+      ],
+      "stories": 4,
+      "heat": 19.996
+    },
+    {
+      "name": "Anthropic",
+      "type": "org",
+      "vecs": [
+        "agency",
+        "culture",
+        "capital",
+        "capability"
+      ],
+      "stories": 3,
+      "heat": 15.389999999999999
+    },
+    {
+      "name": "World Models",
+      "type": "tech",
+      "vecs": [
+        "agency",
+        "capability",
+        "embodiment",
+        "space"
+      ],
+      "stories": 2,
+      "heat": 12.665
+    },
+    {
+      "name": "NVIDIA",
+      "type": "org",
+      "vecs": [
+        "compute",
+        "capital",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.67
+    },
+    {
+      "name": "New York",
+      "type": "place",
+      "vecs": [
+        "compute",
+        "capital",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.67
+    },
+    {
+      "name": "Jensen Huang",
+      "type": "person",
+      "vecs": [
+        "compute",
+        "capital",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.67
+    },
+    {
+      "name": "Apple",
+      "type": "org",
+      "vecs": [
+        "agency",
+        "culture",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 8.319
+    },
+    {
+      "name": "Rocket Lab",
+      "type": "org",
+      "vecs": [
+        "space",
+        "embodiment"
+      ],
+      "stories": 3,
+      "heat": 10.786
+    },
+    {
+      "name": "Claude",
+      "type": "model",
+      "vecs": [
+        "agency",
+        "capability"
+      ],
+      "stories": 1,
+      "heat": 5.666
+    },
+    {
+      "name": "OpenRouter",
+      "type": "org",
+      "vecs": [
+        "agency",
+        "capability"
+      ],
+      "stories": 1,
+      "heat": 5.666
+    },
+    {
+      "name": "Palantir",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 5.278
+    }
+  ],
+  "last_ingest": {
+    "stats": {
+      "fetched": 309,
+      "new": 1,
+      "persisted": 1,
+      "launches_retired": 0,
+      "brief_date": "2026-12-07"
+    },
+    "si": 14.7,
+    "brief_model": "heuristic",
+    "errors": [
+      "venturebeat-ai: temporarily unavailable"
+    ]
+  }
+}
