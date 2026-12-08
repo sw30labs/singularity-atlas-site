@@ -1,0 +1,1 @@
+{"nodes":[{"id":"73aa97b96e57533a","label":"Who Gets Positioned as an Agentic Writer by AI? Span-Level L","kind":"story","url":"https://arxiv.org/abs/2612.09188v1"},{"id":"ent-Llama","label":"Llama","kind":"entity"}],"edges":[{"from":"73aa97b96e57533a","to":"ent-Llama"},{"from":"ent-GPT-5","to":"ent-Llama"}],"loop_editions":[]}
