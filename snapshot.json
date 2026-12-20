@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-20T19:29:10.243263+00:00",
-  "generated_et": "2026-12-20 14:29 EST",
-  "si": 15.8,
-  "epoch": "Slow Takeoff",
+  "generated_utc": "2026-12-20T19:40:24.769857+00:00",
+  "generated_et": "2026-12-20 14:40 EST",
+  "si": 71.5,
+  "epoch": "Singularity",
   "n_stories_24h": 19,
   "countdown": {
     "days": 6586,
@@ -75,98 +75,98 @@
     "date": "2026-12-20",
     "model": "heuristic",
     "n_items": 14,
-    "text": "# Welcome to December 20, 2026\n\nThe Singularity Index reads **15.8/100** \u2014 Slow Takeoff. 6586 days to 2045-01-01. 19 signals crossed the wire in the last cycle.\n\n[Starship | Starlink Group 31-3 (Starship Flight 16) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | LOX'd & Loaded (LOXSAT 1) \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-195 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/) \u2014 *Launch Library* \u00b7 space\n\n[Long March 12A | Flight 2 \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/) \u2014 *Launch Library* \u00b7 space\n\n[OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) \u2014 *The Verge AI* \u00b7 culture, capital\n\n[Long March 12 | SatNet LEO Group TBD? \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
-    "created_at": "2026-12-20T19:27:48.491806+00:00"
+    "text": "# Welcome to December 20, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. 6586 days to 2045-01-01. 19 signals crossed the wire in the last cycle.\n\n[Starship | Starlink Group 31-3 (Starship Flight 16) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | LOX'd & Loaded (LOXSAT 1) \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-195 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/) \u2014 *Launch Library* \u00b7 space\n\n[Long March 12A | Flight 2 \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/) \u2014 *Launch Library* \u00b7 space\n\n[OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) \u2014 *The Verge AI* \u00b7 culture, capital\n\n[Long March 12 | SatNet LEO Group TBD? \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-20T19:40:18.719705+00:00"
   },
   "feeds": {
     "verge-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-20T19:29:06.588531+00:00",
+      "last_fetch": "2026-12-20T19:39:47.453705+00:00",
       "error": null
     },
     "arxiv-cs-lg": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T19:29:06.630813+00:00",
+      "last_fetch": "2026-12-20T19:39:47.464207+00:00",
       "error": null
     },
     "arxiv-cs-ai": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T19:29:06.652630+00:00",
+      "last_fetch": "2026-12-20T19:39:47.467755+00:00",
       "error": null
     },
     "launches": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T19:29:06.689249+00:00",
+      "last_fetch": "2026-12-20T19:39:47.700209+00:00",
       "error": null
     },
     "ars": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T19:29:06.752533+00:00",
+      "last_fetch": "2026-12-20T19:39:47.493668+00:00",
       "error": null
     },
     "arxiv-cs-cl": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T19:29:06.610674+00:00",
+      "last_fetch": "2026-12-20T19:39:47.471479+00:00",
       "error": null
     },
     "mit-tr-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-20T19:29:05.879309+00:00",
+      "last_fetch": "2026-12-20T19:39:47.415850+00:00",
       "error": null
     },
     "interconnects": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T19:29:06.514564+00:00",
+      "last_fetch": "2026-12-20T19:39:47.753683+00:00",
       "error": null
     },
     "import-ai": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T19:29:06.213327+00:00",
+      "last_fetch": "2026-12-20T19:39:47.537814+00:00",
       "error": null
     },
     "openai": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-20T19:29:07.638969+00:00",
+      "last_fetch": "2026-12-20T19:39:47.696004+00:00",
       "error": null
     },
     "deepmind": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-20T19:29:05.941473+00:00",
+      "last_fetch": "2026-12-20T19:39:47.480808+00:00",
       "error": null
     },
     "venturebeat-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-12-20T19:29:07.641632+00:00",
+      "last_fetch": "2026-12-20T19:39:47.429716+00:00",
       "error": "temporarily unavailable"
     },
     "arxiv-cs-ro": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T19:29:06.678147+00:00",
+      "last_fetch": "2026-12-20T19:39:47.458427+00:00",
       "error": null
     },
     "hn-ai": {
       "ok": true,
       "items": 71,
-      "last_fetch": "2026-12-20T19:29:09.065421+00:00",
+      "last_fetch": "2026-12-20T19:39:49.025172+00:00",
       "error": null
     },
     "gdelt-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-12-20T19:27:48.090036+00:00",
+      "last_fetch": "2026-12-20T19:40:18.379978+00:00",
       "error": "temporarily unavailable"
     }
   },
@@ -312,5 +312,19 @@
       "heat": 5.992
     }
   ],
-  "last_ingest": null
+  "last_ingest": {
+    "stats": {
+      "fetched": 269,
+      "new": 0,
+      "persisted": 0,
+      "launches_retired": 0,
+      "brief_date": "2026-12-20"
+    },
+    "si": 71.5,
+    "brief_model": "heuristic",
+    "errors": [
+      "venturebeat-ai: temporarily unavailable",
+      "gdelt-ai: temporarily unavailable"
+    ]
+  }
 }
