@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-20T12:01:06.478440+00:00",
-  "generated_et": "2026-12-20 07:01 EST",
-  "si": 21.2,
+  "generated_utc": "2026-12-20T19:12:27.655651+00:00",
+  "generated_et": "2026-12-20 14:12 EST",
+  "si": 17.8,
   "epoch": "Slow Takeoff",
-  "n_stories_24h": 22,
+  "n_stories_24h": 19,
   "countdown": {
     "days": 6586,
     "years": 18.03,
@@ -30,7 +30,7 @@
     },
     "capital": {
       "label": "Capital",
-      "score": 24.5,
+      "score": 14.0,
       "blurb": "Funding, valuations, revenue, M&A",
       "color": "#ffd600"
     },
@@ -42,7 +42,7 @@
     },
     "agency": {
       "label": "Agency",
-      "score": 20.0,
+      "score": 14.3,
       "blurb": "Agents, tool use, open weights, self-improvement",
       "color": "#d500f9"
     },
@@ -54,13 +54,13 @@
     },
     "space": {
       "label": "Space",
-      "score": 59.2,
+      "score": 57.8,
       "blurb": "Launches, orbital compute, the frontier up",
       "color": "#2979ff"
     },
     "culture": {
       "label": "Culture",
-      "score": 29.0,
+      "score": 14.0,
       "blurb": "Society metabolizing the change",
       "color": "#ffab91"
     }
@@ -75,99 +75,99 @@
     "date": "2026-12-20",
     "model": "heuristic",
     "n_items": 14,
-    "text": "# Welcome to December 20, 2026\n\nThe Singularity Index reads **21.2/100** \u2014 Slow Takeoff. 6586 days to 2045-01-01. 22 signals crossed the wire in the last cycle.\n\n[Starship | Starlink Group 31-3 (Starship Flight 16) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | LOX'd & Loaded (LOXSAT 1) \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-195 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/) \u2014 *Launch Library* \u00b7 space\n\n[Long March 12A | Flight 2 \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/) \u2014 *Launch Library* \u00b7 space\n\n[Anthropic\u2019s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) \u2014 *Interconnects* \u00b7 agency, security, capability\n\n[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) \u2014 *Hacker News* \u00b7 culture, agency\n\n\n*Heuristic edition \u2014 local LLM offline.*",
-    "created_at": "2026-12-20T12:00:59.954991+00:00"
+    "text": "# Welcome to December 20, 2026\n\nThe Singularity Index reads **17.8/100** \u2014 Slow Takeoff. 6586 days to 2045-01-01. 19 signals crossed the wire in the last cycle.\n\n[Starship | Starlink Group 31-3 (Starship Flight 16) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | LOX'd & Loaded (LOXSAT 1) \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-195 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/) \u2014 *Launch Library* \u00b7 space\n\n[Anthropic\u2019s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) \u2014 *Interconnects* \u00b7 agency, security, capability\n\n[Long March 12A | Flight 2 \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/) \u2014 *Launch Library* \u00b7 space\n\n[Long March 12 | SatNet LEO Group TBD? \u2014 China Aerospace Science and Technology Corporation](https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-20T19:00:44.898848+00:00"
   },
   "feeds": {
     "verge-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-20T12:00:08.923319+00:00",
+      "last_fetch": "2026-12-20T19:12:23.493272+00:00",
       "error": null
     },
     "arxiv-cs-lg": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T12:00:08.814952+00:00",
+      "last_fetch": "2026-12-20T19:12:23.289283+00:00",
       "error": null
     },
     "arxiv-cs-ai": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T12:00:08.860889+00:00",
+      "last_fetch": "2026-12-20T19:12:23.316944+00:00",
       "error": null
     },
     "launches": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T12:00:13.910125+00:00",
+      "last_fetch": "2026-12-20T19:12:24.805129+00:00",
       "error": null
     },
     "ars": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T12:00:10.370057+00:00",
+      "last_fetch": "2026-12-20T19:12:23.408855+00:00",
       "error": null
     },
     "arxiv-cs-cl": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T12:00:08.833484+00:00",
+      "last_fetch": "2026-12-20T19:12:23.264814+00:00",
       "error": null
     },
     "mit-tr-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-20T12:00:08.799521+00:00",
+      "last_fetch": "2026-12-20T19:12:23.142028+00:00",
       "error": null
     },
     "interconnects": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T12:00:09.437020+00:00",
+      "last_fetch": "2026-12-20T19:12:25.119688+00:00",
       "error": null
     },
     "import-ai": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-20T12:00:09.188387+00:00",
+      "last_fetch": "2026-12-20T19:12:24.663051+00:00",
       "error": null
     },
     "openai": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-20T12:00:10.183012+00:00",
+      "last_fetch": "2026-12-20T19:12:24.407236+00:00",
       "error": null
     },
     "deepmind": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-20T12:00:10.222850+00:00",
+      "last_fetch": "2026-12-20T19:12:24.788269+00:00",
       "error": null
     },
     "venturebeat-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-12-20T12:00:10.294981+00:00",
+      "last_fetch": "2026-12-20T19:12:24.724030+00:00",
       "error": "temporarily unavailable"
     },
     "arxiv-cs-ro": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-20T12:00:08.724609+00:00",
+      "last_fetch": "2026-12-20T19:12:23.233462+00:00",
       "error": null
     },
     "hn-ai": {
       "ok": true,
       "items": 71,
-      "last_fetch": "2026-12-20T12:00:58.894313+00:00",
+      "last_fetch": "2026-12-20T19:12:26.511111+00:00",
       "error": null
     },
     "gdelt-ai": {
-      "ok": false,
-      "items": 0,
-      "last_fetch": "2026-12-20T12:00:47.819585+00:00",
-      "error": "temporarily unavailable"
+      "ok": true,
+      "items": 40,
+      "last_fetch": "2026-12-20T19:00:34.292221+00:00",
+      "error": null
     }
   },
   "convergence": [
@@ -312,19 +312,5 @@
       "heat": 5.992
     }
   ],
-  "last_ingest": {
-    "stats": {
-      "fetched": 269,
-      "new": 9,
-      "persisted": 9,
-      "launches_retired": 1,
-      "brief_date": "2026-12-20"
-    },
-    "si": 21.2,
-    "brief_model": "heuristic",
-    "errors": [
-      "venturebeat-ai: temporarily unavailable",
-      "gdelt-ai: temporarily unavailable"
-    ]
-  }
+  "last_ingest": null
 }
