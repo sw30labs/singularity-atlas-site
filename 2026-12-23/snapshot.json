@@ -1,0 +1,295 @@
+{
+  "generated_utc": "2026-12-24T01:03:05.654063+00:00",
+  "generated_et": "2026-12-23 20:03 EST",
+  "si": 71.5,
+  "epoch": "Singularity",
+  "n_stories_24h": 15,
+  "countdown": {
+    "days": 6582,
+    "years": 18.02,
+    "target": "2045-01-01"
+  },
+  "milestone": {
+    "gate": 67,
+    "name": "Singularity",
+    "first_confirmed": "2026-09-17",
+    "status": "confirmed"
+  },
+  "vectors": {
+    "capability": {
+      "label": "Capability",
+      "score": 25.1,
+      "blurb": "Frontier models, benchmarks, reasoning",
+      "color": "#00e5ff"
+    },
+    "compute": {
+      "label": "Compute",
+      "score": 8.0,
+      "blurb": "Chips, fabs, datacenters, energy",
+      "color": "#ff6d00"
+    },
+    "capital": {
+      "label": "Capital",
+      "score": 36.9,
+      "blurb": "Funding, valuations, revenue, M&A",
+      "color": "#ffd600"
+    },
+    "embodiment": {
+      "label": "Embodiment",
+      "score": 0.0,
+      "blurb": "Robots, humanoids, drones, autonomy",
+      "color": "#00e676"
+    },
+    "agency": {
+      "label": "Agency",
+      "score": 13.7,
+      "blurb": "Agents, tool use, open weights, self-improvement",
+      "color": "#d500f9"
+    },
+    "security": {
+      "label": "Security",
+      "score": 26.0,
+      "blurb": "Safety, alignment, cyber, regulation",
+      "color": "#ff1744"
+    },
+    "space": {
+      "label": "Space",
+      "score": 31.2,
+      "blurb": "Launches, orbital compute, the frontier up",
+      "color": "#2979ff"
+    },
+    "culture": {
+      "label": "Culture",
+      "score": 42.8,
+      "blurb": "Society metabolizing the change",
+      "color": "#ffab91"
+    }
+  },
+  "graph": {
+    "stories": 325,
+    "entities": 98,
+    "briefs": 1,
+    "edges": 2013
+  },
+  "brief": {
+    "date": "2026-12-24",
+    "model": "heuristic",
+    "n_items": 14,
+    "text": "# Welcome to December 24, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 15 signals crossed the wire in the last cycle.\n\n[Electron | LOX'd & Loaded (LOXSAT 1) \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/) \u2014 *Launch Library* \u00b7 space\n\n[Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) \u2014 *The Verge AI* \u00b7 capability, security, capital, culture\n\n[Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) \u2014 *The Verge AI* \u00b7 security, capital, culture\n\n[No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop) \u2014 *The Verge AI* \u00b7 culture, capital, compute\n\n[Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/) \u2014 *MIT Tech Review AI* \u00b7 capability, agency, culture, security\n\n[Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses) \u2014 *The Verge AI* \u00b7 culture, capital\n\n[Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?) \u2014 Russian Space Forces](https://ll.thespacedevs.com/2.2.0/launch/82949491-5117-4e7c-8d48-10304d2868ca/) \u2014 *Launch Library* \u00b7 space\n\n[Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement) \u2014 *The Verge AI* \u00b7 culture, capital\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-24T00:54:03.459914+00:00"
+  },
+  "feeds": {
+    "verge-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-12-24T00:54:08.708661+00:00",
+      "error": null
+    },
+    "arxiv-cs-lg": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-24T00:54:08.593510+00:00",
+      "error": null
+    },
+    "arxiv-cs-ai": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-24T00:54:08.608265+00:00",
+      "error": null
+    },
+    "launches": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-24T00:54:28.346323+00:00",
+      "error": null
+    },
+    "ars": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-24T00:54:08.622124+00:00",
+      "error": null
+    },
+    "arxiv-cs-cl": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-24T00:54:08.603495+00:00",
+      "error": null
+    },
+    "mit-tr-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2026-12-24T00:54:08.641507+00:00",
+      "error": null
+    },
+    "interconnects": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-24T00:54:08.783026+00:00",
+      "error": null
+    },
+    "import-ai": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2026-12-24T00:54:08.700387+00:00",
+      "error": null
+    },
+    "openai": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-12-24T00:54:08.952528+00:00",
+      "error": null
+    },
+    "deepmind": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2026-12-24T00:54:08.653563+00:00",
+      "error": null
+    },
+    "venturebeat-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-12-24T00:54:08.622708+00:00",
+      "error": "temporarily unavailable"
+    },
+    "arxiv-cs-ro": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2026-12-24T00:54:08.598522+00:00",
+      "error": null
+    },
+    "hn-ai": {
+      "ok": true,
+      "items": 71,
+      "last_fetch": "2026-12-24T00:54:10.948196+00:00",
+      "error": null
+    },
+    "gdelt-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-12-24T00:54:37.728416+00:00",
+      "error": "temporarily unavailable"
+    }
+  },
+  "convergence": [
+    {
+      "name": "Claude",
+      "type": "model",
+      "vecs": [
+        "capability",
+        "capital",
+        "agency",
+        "embodiment",
+        "security",
+        "culture"
+      ],
+      "stories": 3,
+      "heat": 29.535999999999994
+    },
+    {
+      "name": "Anthropic",
+      "type": "org",
+      "vecs": [
+        "security",
+        "capital",
+        "culture",
+        "capability",
+        "agency"
+      ],
+      "stories": 4,
+      "heat": 35.711
+    },
+    {
+      "name": "OpenAI",
+      "type": "org",
+      "vecs": [
+        "capability",
+        "security",
+        "agency",
+        "capital",
+        "culture"
+      ],
+      "stories": 2,
+      "heat": 12.584999999999999
+    },
+    {
+      "name": "DeepSeek",
+      "type": "org",
+      "vecs": [
+        "agency",
+        "capability",
+        "security",
+        "culture"
+      ],
+      "stories": 2,
+      "heat": 16.302
+    },
+    {
+      "name": "World Models",
+      "type": "tech",
+      "vecs": [
+        "capability",
+        "compute",
+        "agency",
+        "embodiment"
+      ],
+      "stories": 2,
+      "heat": 15.833999999999998
+    },
+    {
+      "name": "GPT-6",
+      "type": "model",
+      "vecs": [
+        "embodiment",
+        "agency",
+        "capability"
+      ],
+      "stories": 2,
+      "heat": 14.336
+    },
+    {
+      "name": "Colossus",
+      "type": "tech",
+      "vecs": [
+        "culture",
+        "capital",
+        "compute"
+      ],
+      "stories": 1,
+      "heat": 7.455
+    },
+    {
+      "name": "ChatGPT",
+      "type": "model",
+      "vecs": [
+        "capability",
+        "agency"
+      ],
+      "stories": 1,
+      "heat": 5.666
+    },
+    {
+      "name": "Meta",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 4.606
+    }
+  ],
+  "last_ingest": {
+    "stats": {
+      "fetched": 269,
+      "new": 0,
+      "persisted": 0,
+      "launches_retired": 0
+    },
+    "si": 71.5,
+    "brief_model": null,
+    "errors": [
+      "venturebeat-ai: temporarily unavailable",
+      "gdelt-ai: temporarily unavailable"
+    ]
+  }
+}
