@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-24T12:00:07.114382+00:00",
-  "generated_et": "2026-12-24 07:00 EST",
+  "generated_utc": "2026-12-25T12:00:08.574576+00:00",
+  "generated_et": "2026-12-25 07:00 EST",
   "si": 71.5,
   "epoch": "Singularity",
-  "n_stories_24h": 114,
+  "n_stories_24h": 103,
   "countdown": {
-    "days": 6582,
+    "days": 6581,
     "years": 18.02,
     "target": "2045-01-01"
   },
@@ -18,156 +18,156 @@
   "vectors": {
     "capability": {
       "label": "Capability",
-      "score": 87.5,
+      "score": 84.9,
       "blurb": "Frontier models, benchmarks, reasoning",
       "color": "#00e5ff"
     },
     "compute": {
       "label": "Compute",
-      "score": 55.3,
+      "score": 38.1,
       "blurb": "Chips, fabs, datacenters, energy",
       "color": "#ff6d00"
     },
     "capital": {
       "label": "Capital",
-      "score": 45.5,
+      "score": 40.6,
       "blurb": "Funding, valuations, revenue, M&A",
       "color": "#ffd600"
     },
     "embodiment": {
       "label": "Embodiment",
-      "score": 67.6,
+      "score": 66.0,
       "blurb": "Robots, humanoids, drones, autonomy",
       "color": "#00e676"
     },
     "agency": {
       "label": "Agency",
-      "score": 84.6,
+      "score": 82.0,
       "blurb": "Agents, tool use, open weights, self-improvement",
       "color": "#d500f9"
     },
     "security": {
       "label": "Security",
-      "score": 52.0,
+      "score": 23.5,
       "blurb": "Safety, alignment, cyber, regulation",
       "color": "#ff1744"
     },
     "space": {
       "label": "Space",
-      "score": 30.8,
+      "score": 41.7,
       "blurb": "Launches, orbital compute, the frontier up",
       "color": "#2979ff"
     },
     "culture": {
       "label": "Culture",
-      "score": 54.4,
+      "score": 51.4,
       "blurb": "Society metabolizing the change",
       "color": "#ffab91"
     }
   },
   "graph": {
-    "stories": 480,
+    "stories": 617,
     "entities": 98,
-    "briefs": 1,
-    "edges": 2338
+    "briefs": 2,
+    "edges": 2600
   },
   "brief": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "model": "heuristic",
     "n_items": 14,
-    "text": "# Welcome to December 24, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 142 signals crossed the wire in the last cycle.\n\n[Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225v1) \u2014 *arXiv cs.AI* \u00b7 agency, capability\n\n[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v1) \u2014 *arXiv cs.AI* \u00b7 capability, embodiment, agency\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving](https://arxiv.org/abs/2612.39343v1) \u2014 *arXiv cs.AI* \u00b7 agency, capability, compute\n\n[FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492v1) \u2014 *arXiv cs.RO* \u00b7 capability, embodiment, agency\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) \u2014 *The Verge AI* \u00b7 capability, security, capital, culture\n\n[Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785v1) \u2014 *arXiv cs.CL* \u00b7 security, capability, agency\n\n[MARPLE: Large Language Models Are Scalable Robot Policy Learners](https://arxiv.org/abs/2612.39169v1) \u2014 *arXiv cs.CL* \u00b7 embodiment, agency, capability\n\n[Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials](https://arxiv.org/abs/2612.39258v1) \u2014 *arXiv cs.CL* \u00b7 agency, culture, capability\n\n\n*Heuristic edition \u2014 local LLM offline.*",
-    "created_at": "2026-12-24T06:24:37.556283+00:00"
+    "text": "# Welcome to December 25, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 131 signals crossed the wire in the last cycle.\n\n[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1) \u2014 *arXiv cs.CL* \u00b7 capability, compute, agency, culture\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450v1) \u2014 *arXiv cs.CL* \u00b7 capability, agency\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1) \u2014 *arXiv cs.CL* \u00b7 capability, agency\n\n[The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) \u2014 *The Verge AI* \u00b7 capital, space, culture, compute\n\n[SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model](https://arxiv.org/abs/2612.41259v1) \u2014 *arXiv cs.CL* \u00b7 culture, capability, agency\n\n[BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](https://arxiv.org/abs/2612.40707v1) \u2014 *arXiv cs.CL* \u00b7 agency, capability\n\n[Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753v1) \u2014 *arXiv cs.AI* \u00b7 agency, capability\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-25T06:09:38.876450+00:00"
   },
   "feeds": {
     "verge-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-24T11:54:08.633650+00:00",
+      "last_fetch": "2026-12-25T11:54:08.688112+00:00",
       "error": null
     },
     "arxiv-cs-lg": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-24T11:54:08.679852+00:00",
+      "last_fetch": "2026-12-25T11:54:08.677224+00:00",
       "error": null
     },
     "arxiv-cs-ai": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-24T11:54:08.616471+00:00",
+      "last_fetch": "2026-12-25T11:54:08.673299+00:00",
       "error": null
     },
     "launches": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-24T11:54:08.794592+00:00",
+      "last_fetch": "2026-12-25T11:54:08.870485+00:00",
       "error": null
     },
     "ars": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-24T11:54:08.690669+00:00",
+      "last_fetch": "2026-12-25T11:54:08.880884+00:00",
       "error": null
     },
     "arxiv-cs-cl": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-24T11:54:08.665873+00:00",
+      "last_fetch": "2026-12-25T11:54:08.682513+00:00",
       "error": null
     },
     "mit-tr-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-24T11:54:08.658304+00:00",
+      "last_fetch": "2026-12-25T11:54:08.654352+00:00",
       "error": null
     },
     "interconnects": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-24T11:54:08.791644+00:00",
+      "last_fetch": "2026-12-25T11:54:08.976948+00:00",
       "error": null
     },
     "import-ai": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-24T11:54:08.737621+00:00",
+      "last_fetch": "2026-12-25T11:54:08.924001+00:00",
       "error": null
     },
     "openai": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-24T11:54:09.077780+00:00",
+      "last_fetch": "2026-12-25T11:54:08.864408+00:00",
       "error": null
     },
     "deepmind": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-24T11:54:08.675589+00:00",
+      "last_fetch": "2026-12-25T11:54:08.697598+00:00",
       "error": null
     },
     "venturebeat-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-12-24T11:54:08.793037+00:00",
+      "last_fetch": "2026-12-25T11:54:08.868947+00:00",
       "error": "temporarily unavailable"
     },
     "arxiv-cs-ro": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-24T11:54:08.625922+00:00",
+      "last_fetch": "2026-12-25T11:54:08.668323+00:00",
       "error": null
     },
     "hn-ai": {
       "ok": true,
       "items": 71,
-      "last_fetch": "2026-12-24T11:54:10.414936+00:00",
+      "last_fetch": "2026-12-25T11:54:10.483401+00:00",
       "error": null
     },
     "gdelt-ai": {
-      "ok": true,
-      "items": 40,
-      "last_fetch": "2026-12-24T11:54:24.393690+00:00",
-      "error": null
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2026-12-25T11:54:37.498467+00:00",
+      "error": "temporarily unavailable"
     }
   },
   "convergence": [
@@ -186,17 +186,17 @@
       "heat": 46.96
     },
     {
-      "name": "Anthropic",
-      "type": "org",
+      "name": "World Models",
+      "type": "tech",
       "vecs": [
-        "capability",
         "culture",
-        "security",
-        "capital",
-        "agency"
+        "capability",
+        "agency",
+        "embodiment",
+        "compute"
       ],
-      "stories": 5,
-      "heat": 41.12699999999999
+      "stories": 10,
+      "heat": 64.87300000000002
     },
     {
       "name": "OpenAI",
@@ -212,53 +212,76 @@
       "heat": 28.359
     },
     {
-      "name": "DeepSeek",
+      "name": "SpaceX",
       "type": "org",
       "vecs": [
-        "compute",
-        "agency",
-        "capability",
-        "security",
-        "culture"
-      ],
-      "stories": 3,
-      "heat": 24.219
-    },
-    {
-      "name": "World Models",
-      "type": "tech",
-      "vecs": [
-        "capability",
-        "agency",
-        "embodiment",
+        "space",
+        "capital",
+        "culture",
         "compute"
       ],
-      "stories": 7,
-      "heat": 47.16300000000002
+      "stories": 9,
+      "heat": 33.29
     },
     {
-      "name": "Meta",
+      "name": "Anthropic",
       "type": "org",
       "vecs": [
-        "agency",
-        "culture",
         "capability",
+        "culture",
+        "security",
         "capital"
       ],
-      "stories": 2,
-      "heat": 12.925
+      "stories": 4,
+      "heat": 29.794999999999995
     },
     {
       "name": "Transformer",
       "type": "tech",
       "vecs": [
-        "compute",
         "capability",
         "agency",
+        "compute",
         "embodiment"
       ],
+      "stories": 5,
+      "heat": 18.823
+    },
+    {
+      "name": "Meta",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "culture",
+        "agency",
+        "capability"
+      ],
       "stories": 3,
-      "heat": 12.02
+      "heat": 18.203
+    },
+    {
+      "name": "DeepSeek",
+      "type": "org",
+      "vecs": [
+        "capability",
+        "culture",
+        "compute",
+        "agency"
+      ],
+      "stories": 3,
+      "heat": 17.683
+    },
+    {
+      "name": "MCP",
+      "type": "tech",
+      "vecs": [
+        "capability",
+        "compute",
+        "agency",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 11.56
     },
     {
       "name": "GPT-6",
@@ -292,32 +315,11 @@
       ],
       "stories": 1,
       "heat": 8.319
-    },
-    {
-      "name": "Colossus",
-      "type": "tech",
-      "vecs": [
-        "culture",
-        "capital",
-        "compute"
-      ],
-      "stories": 1,
-      "heat": 7.455
-    },
-    {
-      "name": "ChatGPT",
-      "type": "model",
-      "vecs": [
-        "agency",
-        "capability"
-      ],
-      "stories": 2,
-      "heat": 10.272
     }
   ],
   "last_ingest": {
     "stats": {
-      "fetched": 309,
+      "fetched": 269,
       "new": 0,
       "persisted": 0,
       "launches_retired": 0
@@ -325,7 +327,8 @@
     "si": 71.5,
     "brief_model": null,
     "errors": [
-      "venturebeat-ai: temporarily unavailable"
+      "venturebeat-ai: temporarily unavailable",
+      "gdelt-ai: temporarily unavailable"
     ]
   }
 }
