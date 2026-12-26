@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-25T12:00:08.574576+00:00",
-  "generated_et": "2026-12-25 07:00 EST",
+  "generated_utc": "2026-12-26T12:00:08.480552+00:00",
+  "generated_et": "2026-12-26 07:00 EST",
   "si": 71.5,
   "epoch": "Singularity",
-  "n_stories_24h": 103,
+  "n_stories_24h": 7,
   "countdown": {
-    "days": 6581,
+    "days": 6580,
     "years": 18.02,
     "target": "2045-01-01"
   },
@@ -18,156 +18,156 @@
   "vectors": {
     "capability": {
       "label": "Capability",
-      "score": 84.9,
+      "score": 0.0,
       "blurb": "Frontier models, benchmarks, reasoning",
       "color": "#00e5ff"
     },
     "compute": {
       "label": "Compute",
-      "score": 38.1,
+      "score": 8.5,
       "blurb": "Chips, fabs, datacenters, energy",
       "color": "#ff6d00"
     },
     "capital": {
       "label": "Capital",
-      "score": 40.6,
+      "score": 8.5,
       "blurb": "Funding, valuations, revenue, M&A",
       "color": "#ffd600"
     },
     "embodiment": {
       "label": "Embodiment",
-      "score": 66.0,
+      "score": 0.0,
       "blurb": "Robots, humanoids, drones, autonomy",
       "color": "#00e676"
     },
     "agency": {
       "label": "Agency",
-      "score": 82.0,
+      "score": 0.0,
       "blurb": "Agents, tool use, open weights, self-improvement",
       "color": "#d500f9"
     },
     "security": {
       "label": "Security",
-      "score": 23.5,
+      "score": 0.0,
       "blurb": "Safety, alignment, cyber, regulation",
       "color": "#ff1744"
     },
     "space": {
       "label": "Space",
-      "score": 41.7,
+      "score": 35.2,
       "blurb": "Launches, orbital compute, the frontier up",
       "color": "#2979ff"
     },
     "culture": {
       "label": "Culture",
-      "score": 51.4,
+      "score": 8.5,
       "blurb": "Society metabolizing the change",
       "color": "#ffab91"
     }
   },
   "graph": {
-    "stories": 617,
+    "stories": 624,
     "entities": 98,
-    "briefs": 2,
-    "edges": 2600
+    "briefs": 3,
+    "edges": 2619
   },
   "brief": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "model": "heuristic",
-    "n_items": 14,
-    "text": "# Welcome to December 25, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 131 signals crossed the wire in the last cycle.\n\n[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1) \u2014 *arXiv cs.CL* \u00b7 capability, compute, agency, culture\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450v1) \u2014 *arXiv cs.CL* \u00b7 capability, agency\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1) \u2014 *arXiv cs.CL* \u00b7 capability, agency\n\n[The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) \u2014 *The Verge AI* \u00b7 capital, space, culture, compute\n\n[SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model](https://arxiv.org/abs/2612.41259v1) \u2014 *arXiv cs.CL* \u00b7 culture, capability, agency\n\n[BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](https://arxiv.org/abs/2612.40707v1) \u2014 *arXiv cs.CL* \u00b7 agency, capability\n\n[Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753v1) \u2014 *arXiv cs.AI* \u00b7 agency, capability\n\n\n*Heuristic edition \u2014 local LLM offline.*",
-    "created_at": "2026-12-25T06:09:38.876450+00:00"
+    "n_items": 7,
+    "text": "# Welcome to December 26, 2026\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 7 signals crossed the wire in the last cycle.\n\n[Falcon 9 Block 5 | Starlink Group 15-21 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | Starlink Group 15-19 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Electron | BlackSky Gen-3 7 \u2014 Rocket Lab](https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) \u2014 *The Verge AI* \u00b7 capital, compute, culture\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?) \u2014 Russian Space Forces](https://ll.thespacedevs.com/2.2.0/launch/82949491-5117-4e7c-8d48-10304d2868ca/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Vega-C | IRIDE 1 \u2014 Avio S.p.A](https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2026-12-26T00:09:39.340536+00:00"
   },
   "feeds": {
     "verge-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-25T11:54:08.688112+00:00",
+      "last_fetch": "2026-12-26T11:54:08.671560+00:00",
       "error": null
     },
     "arxiv-cs-lg": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-25T11:54:08.677224+00:00",
+      "last_fetch": "2026-12-26T11:54:08.643007+00:00",
       "error": null
     },
     "arxiv-cs-ai": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-25T11:54:08.673299+00:00",
+      "last_fetch": "2026-12-26T11:54:08.676938+00:00",
       "error": null
     },
     "launches": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-25T11:54:08.870485+00:00",
+      "last_fetch": "2026-12-26T11:54:09.911075+00:00",
       "error": null
     },
     "ars": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-25T11:54:08.880884+00:00",
+      "last_fetch": "2026-12-26T11:54:08.972426+00:00",
       "error": null
     },
     "arxiv-cs-cl": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-25T11:54:08.682513+00:00",
+      "last_fetch": "2026-12-26T11:54:08.663789+00:00",
       "error": null
     },
     "mit-tr-ai": {
       "ok": true,
       "items": 10,
-      "last_fetch": "2026-12-25T11:54:08.654352+00:00",
+      "last_fetch": "2026-12-26T11:54:08.698997+00:00",
       "error": null
     },
     "interconnects": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-25T11:54:08.976948+00:00",
+      "last_fetch": "2026-12-26T11:54:09.036688+00:00",
       "error": null
     },
     "import-ai": {
       "ok": true,
       "items": 20,
-      "last_fetch": "2026-12-25T11:54:08.924001+00:00",
+      "last_fetch": "2026-12-26T11:54:08.756742+00:00",
       "error": null
     },
     "openai": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-25T11:54:08.864408+00:00",
+      "last_fetch": "2026-12-26T11:54:08.915210+00:00",
       "error": null
     },
     "deepmind": {
       "ok": true,
       "items": 25,
-      "last_fetch": "2026-12-25T11:54:08.697598+00:00",
+      "last_fetch": "2026-12-26T11:54:08.712173+00:00",
       "error": null
     },
     "venturebeat-ai": {
       "ok": false,
       "items": 0,
-      "last_fetch": "2026-12-25T11:54:08.868947+00:00",
+      "last_fetch": "2026-12-26T11:54:08.702675+00:00",
       "error": "temporarily unavailable"
     },
     "arxiv-cs-ro": {
       "ok": true,
       "items": 12,
-      "last_fetch": "2026-12-25T11:54:08.668323+00:00",
+      "last_fetch": "2026-12-26T11:54:08.653350+00:00",
       "error": null
     },
     "hn-ai": {
       "ok": true,
       "items": 71,
-      "last_fetch": "2026-12-25T11:54:10.483401+00:00",
+      "last_fetch": "2026-12-26T11:54:11.107653+00:00",
       "error": null
     },
     "gdelt-ai": {
-      "ok": false,
-      "items": 0,
-      "last_fetch": "2026-12-25T11:54:37.498467+00:00",
-      "error": "temporarily unavailable"
+      "ok": true,
+      "items": 40,
+      "last_fetch": "2026-12-26T11:54:42.368077+00:00",
+      "error": null
     }
   },
   "convergence": [
@@ -178,12 +178,11 @@
         "capability",
         "culture",
         "agency",
-        "capital",
         "security",
-        "embodiment"
+        "capital"
       ],
-      "stories": 6,
-      "heat": 46.96
+      "stories": 3,
+      "heat": 22.164
     },
     {
       "name": "World Models",
@@ -192,24 +191,10 @@
         "culture",
         "capability",
         "agency",
-        "embodiment",
-        "compute"
+        "embodiment"
       ],
-      "stories": 10,
-      "heat": 64.87300000000002
-    },
-    {
-      "name": "OpenAI",
-      "type": "org",
-      "vecs": [
-        "agency",
-        "culture",
-        "capital",
-        "security",
-        "capability"
-      ],
-      "stories": 4,
-      "heat": 28.359
+      "stories": 7,
+      "heat": 40.36900000000001
     },
     {
       "name": "SpaceX",
@@ -220,8 +205,8 @@
         "culture",
         "compute"
       ],
-      "stories": 9,
-      "heat": 33.29
+      "stories": 10,
+      "heat": 35.687999999999995
     },
     {
       "name": "Anthropic",
@@ -232,20 +217,8 @@
         "security",
         "capital"
       ],
-      "stories": 4,
-      "heat": 29.794999999999995
-    },
-    {
-      "name": "Transformer",
-      "type": "tech",
-      "vecs": [
-        "capability",
-        "agency",
-        "compute",
-        "embodiment"
-      ],
-      "stories": 5,
-      "heat": 18.823
+      "stories": 3,
+      "heat": 24.664999999999992
     },
     {
       "name": "Meta",
@@ -268,8 +241,8 @@
         "compute",
         "agency"
       ],
-      "stories": 3,
-      "heat": 17.683
+      "stories": 2,
+      "heat": 12.713
     },
     {
       "name": "MCP",
@@ -284,15 +257,15 @@
       "heat": 11.56
     },
     {
-      "name": "GPT-6",
-      "type": "model",
+      "name": "Transformer",
+      "type": "tech",
       "vecs": [
         "capability",
         "agency",
-        "embodiment"
+        "compute"
       ],
-      "stories": 2,
-      "heat": 14.336000000000002
+      "stories": 4,
+      "heat": 16.877
     },
     {
       "name": "HBM",
@@ -315,11 +288,33 @@
       ],
       "stories": 1,
       "heat": 8.319
+    },
+    {
+      "name": "Jensen Huang",
+      "type": "person",
+      "vecs": [
+        "capital",
+        "compute",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.124
+    },
+    {
+      "name": "NVIDIA",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "compute",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.124
     }
   ],
   "last_ingest": {
     "stats": {
-      "fetched": 269,
+      "fetched": 309,
       "new": 0,
       "persisted": 0,
       "launches_retired": 0
@@ -327,8 +322,7 @@
     "si": 71.5,
     "brief_model": null,
     "errors": [
-      "venturebeat-ai: temporarily unavailable",
-      "gdelt-ai: temporarily unavailable"
+      "venturebeat-ai: temporarily unavailable"
     ]
   }
 }
