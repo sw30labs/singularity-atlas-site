@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Singularity Atlas Site — repository profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;600&family=Geist+Mono:wght@400;600&display=swap">
+<style>
+:root{--paper:#f5f5f5;--ink:#2d3142;--muted:#4f5d75;--soft:#5c6578;--accent:#eb6c36;--accent-ink:#b84312;--link:#2e5aa8;--rule:rgba(45,49,66,.10)}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font-family:Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.55;background:var(--paper)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:6px 10px;z-index:2}
+.skip:focus{left:8px}
+.banner{background:var(--ink);color:var(--paper);font-family:"Geist Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 28px;display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap}
+.page{max-width:1096px;margin:0 auto;padding:36px 28px 80px;width:100%}
+.titleblock{padding:28px 0 22px;border-bottom:1px solid var(--rule)}
+.eyebrow,.fig-eyebrow{font-family:"Geist Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:1.75rem;line-height:1.15;margin:10px 0 6px;letter-spacing:-.01em}
+h2{font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:17px;letter-spacing:-.005em;margin:4px 0 14px}
+h3{font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:14px;margin:22px 0 8px}
+p{margin:0 0 10px;color:var(--ink)}
+.subtitle{color:var(--muted);font-size:14px;max-width:680px;overflow-wrap:anywhere}
+.toc{margin:22px 0 0;padding:14px 0 0}
+.toc ol{margin:8px 0 0;padding-left:20px;columns:2;column-gap:32px}
+.toc li{margin:0 0 4px;break-inside:avoid}
+.toc a{color:var(--link);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.control-page{margin:30px 0 6px;padding:22px 24px;border:1px solid var(--rule);border-radius:6px;background:#fff}
+.control-page h2{margin:0 0 8px;font-size:15px}
+.control{width:100%;border-collapse:collapse;margin-top:10px;table-layout:fixed}
+.control th{text-align:left;font-weight:500;color:var(--soft);font-size:11px;font-family:"Geist Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px 6px 0;vertical-align:top;width:190px}
+.control td{padding:6px 0;border-bottom:1px solid var(--rule);color:var(--ink);overflow-wrap:anywhere;word-break:break-word}
+.control tr:last-child td{border-bottom:0}
+.view{margin-top:52px;padding-top:22px;border-top:1px solid var(--rule)}
+.view-head{display:flex;align-items:baseline;gap:14px;margin:0 0 12px}
+.view-letter{font-family:"Instrument Serif",Georgia,serif;font-size:30px;line-height:1;color:var(--soft);min-width:24px}
+.view-head .fig-eyebrow{margin-bottom:4px}
+.view-head h2{margin:2px 0 0}
+.auth .view-head{margin-bottom:14px}
+.summary{}
+figure{margin:0 0 44px;padding:0}
+.auth figure,.appendix figure{margin-top:26px}
+.view > figure:last-child{margin-bottom:0}
+figcaption{margin-top:12px;max-width:720px}
+figcaption p{color:var(--muted);font-size:13px;margin-bottom:6px}
+.fig-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;min-width:0}
+svg.fig{width:100%;min-width:1040px;height:auto;display:block;background:var(--paper);margin-top:14px}
+.fig-hint{display:none;margin:8px 0 0;color:var(--soft);font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;padding-top:10px;border-top:1px solid var(--rule);font-size:11px;color:var(--muted);font-family:"Geist Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+.lg-item{display:inline-flex;align-items:center;gap:7px}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px}
+text{font-family:Geist,system-ui,sans-serif}
+text.eyebrow{font-family:"Geist Mono",ui-monospace,monospace;font-size:7.5px;letter-spacing:.12em}
+text.name{font-size:12px;font-weight:600}
+text.sub{font-size:9px}
+text.key,text.mode{font-family:"Geist Mono",ui-monospace,monospace;font-size:8px}
+text.label{font-family:"Geist Mono",ui-monospace,monospace;font-size:8px;letter-spacing:.08em}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;min-width:0}
+table.grid-table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:13px}
+table.grid-table caption{caption-side:top;text-align:left;font-weight:600;font-size:13px;margin:0 0 8px;color:var(--ink)}
+table.grid-table th{text-align:left;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);padding:6px 12px 6px 0;border-bottom:1px solid var(--rule)}
+table.grid-table td{padding:8px 12px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+ul{margin:6px 0 14px;padding-left:18px}
+li{margin-bottom:5px}
+.ph{background:rgba(235,108,54,.12);color:var(--accent-ink);border-bottom:1px dashed var(--accent);padding:0 2px;border-radius:2px}
+.aside{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:15px;color:var(--muted);margin:40px 0;padding:0 0 0 18px;border-left:2px solid var(--accent)}
+.appendix{margin-top:0;padding-top:0}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);color:var(--muted);font-size:12px}
+footer a{color:var(--link)}
+@media screen and (max-width:720px){
+html,body{overflow-x:hidden}
+.banner{padding:8px 16px;font-size:10px;letter-spacing:.08em;gap:6px}
+.page,main,section,figure,.view{padding-left:0;max-width:100%;min-width:0}
+.page{padding:20px 16px 56px}
+.titleblock{padding:20px 0 16px}
+.toc ol{columns:1}
+.control-page{padding:16px}
+.control,.control tbody,.control tr,.control th,.control td{display:block;width:100%}
+.control th{padding:8px 0 0;letter-spacing:.06em}
+.control td{padding:2px 0 8px}
+.view{margin-top:36px}
+.fig-scroll,.table-wrap{width:100%;max-width:100%;overflow-x:auto}
+.fig-hint{display:block}
+table.grid-table{min-width:0;width:100%;margin-top:8px}
+table.grid-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+table.grid-table,table.grid-table tbody,table.grid-table tr,table.grid-table td{display:block;width:100%}
+table.grid-table tr{padding:10px 0;border-bottom:1px solid var(--rule)}
+table.grid-table td{padding:2px 0 8px;border-bottom:0;overflow-wrap:anywhere}
+table.grid-table td::before{content:attr(data-label);display:block;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 2px}
+table.grid-table tr:last-child{border-bottom:0}
+figcaption,figcaption p{max-width:100%}
+}
+@media print{
+.skip,.toc,.fig-hint{display:none}
+.banner,.control-page,svg.fig,.ph{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.banner{letter-spacing:.06em;font-size:10px;gap:12px;padding:6px 0}
+.page{max-width:none;padding:0}
+.titleblock{padding:12px 0 10px}
+.control-page{break-after:page;margin:14px 0 0;padding:12px 14px}
+.control th,.control td{padding:3px 0}
+.control-page h3{margin:10px 0 4px}
+.control-page ul{margin:4px 0 0}
+.view{break-before:page}
+.view:first-of-type{break-before:auto}
+h2,h3{break-after:avoid}
+figure,table,.table-wrap{break-inside:avoid}
+.fig-scroll{overflow:visible}
+svg.fig{min-width:0;width:100%;max-width:100%}
+}
+@page{size:A4;margin:12mm}
+
+</style>
+</head>
+<body><a class="skip" href="#sec-A">Skip to summary</a>
+<div class="banner"><span>Public — open-source repository · v0.1 · Draft</span><span>Singularity Atlas Site — repository profile</span>
+</div>
+<main class="page">
+<header class="titleblock">
+<div class="eyebrow">Singularity Atlas Site — repository profile
+</div>
+<h1>How Singularity Atlas Site works
+</h1>
+<p class="subtitle">Workflow, tech stack, authentication, data flows, records, and the static-archive publishing model.
+</p>
+<nav class="toc" aria-label="Contents">
+<div class="eyebrow">Contents
+</div>
+<ol><li><a href="#sec-A">A · At a glance</a></li><li><a href="#sec-B">B · Workflow</a></li><li><a href="#sec-C">C · Tech stack</a></li><li><a href="#sec-D">D · Authentication</a></li><li><a href="#sec-E">E · Data flow (DFD level 0)</a></li><li><a href="#sec-F">F · Records (ERD level 0)</a></li><li><a href="#sec-G">G · Framework</a></li>
+</ol>
+</nav>
+</header>
+<section class="control-page" id="document-control">
+<h2>Document control
+</h2>
+<div class="table-wrap">
+<table class="control">
+<tbody>
+<tr><th scope="row">Document title</th><td>Singularity Atlas Site — repository profile</td>
+</tr>
+<tr><th scope="row">Document ID</th><td>RP-SINGULARITY-ATLAS-SITE-20261227</td>
+</tr>
+<tr><th scope="row">Version and status</th><td>0.1 · Draft</td>
+</tr>
+<tr><th scope="row">Classification</th><td>Public — open-source repository</td>
+</tr>
+<tr><th scope="row">Prepared by</th><td>profile-repo skill 1.1.0</td>
+</tr>
+<tr><th scope="row">Owner</th><td><span class="ph">[Add repository owner]</span></td>
+</tr>
+<tr><th scope="row">Reviewers</th><td><span class="ph">[Add reviewers]</span></td>
+</tr>
+<tr><th scope="row">Approver</th><td><span class="ph">[Add approver]</span></td>
+</tr>
+<tr><th scope="row">Distribution</th><td>Public repository readers</td>
+</tr>
+<tr><th scope="row">Source repository</th><td>sw30labs/singularity-atlas-site (GitHub)</td>
+</tr>
+<tr><th scope="row">Ref</th><td>main</td>
+</tr>
+<tr><th scope="row">Commit</th><td>9149a91555add22cadf65ff17b8782531e7d4e57</td>
+</tr>
+<tr><th scope="row">Snapshot date</th><td>2026-12-27</td>
+</tr>
+<tr><th scope="row">Generated on</th><td>2026-12-27</td>
+</tr>
+<tr><th scope="row">Generated with</th><td>profile-repo skill 1.1.0</td>
+</tr>
+<tr><th scope="row">Next review</th><td>When the static bundle layout or hosting headers change</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>History
+</h3>
+<div class="table-wrap">
+<table class="grid-table">
+<thead>
+<tr><th scope="col">Version</th><th scope="col">Date</th><th scope="col">Author</th><th scope="col">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Version">0.1</td><td data-label="Date">2026-12-27</td><td data-label="Author">profile-repo skill 1.1.0</td><td data-label="Change">Initial repository profile from main snapshot 9149a91.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul><li><strong>Built from repository contents only.</strong> Status reflects the 2026-12-27 snapshot.</li><li>This repository holds generated static site output; source code lives in sw30labs/singularity-atlas.</li>
+</ul>
+</section>
+<section class="view summary" id="sec-A">
+<div class="view-head"><span class="view-letter" aria-hidden="true">A</span>
+<div>
+<div class="fig-eyebrow">A · At a glance
+</div>
+<h2>A pure-static publishing repository serving live and daily archived Singularity Atlas snapshots
+</h2>
+</div>
+</div>
+<p>Singularity Atlas Site is the static-hosting repository for Singularity Atlas. It contains no backend server, build step, or package manifest: only pre-rendered HTML, CSS, vanilla JavaScript (app.js and static-shim.js), security headers (_headers), and daily dated snapshot folders from 2026-10-09 through 2026-12-26.
+</p>
+<p>The upstream Singularity Atlas generator exports each daily snapshot and commits it here so a static CDN host can serve the latest view at root alongside historical archives.
+</p>
+<div class="table-wrap">
+<table class="grid-table">
+<thead>
+<tr><th scope="col">Dimension</th><th scope="col">Repository evidence (2026-12-27)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Dimension">Primary purpose</td><td data-label="Repository evidence (2026-12-27)">Host static HTML/JS/JSON snapshots of Singularity Atlas with daily history</td>
+</tr>
+<tr><td data-label="Dimension">Runtime status</td><td data-label="Repository evidence (2026-12-27)">Published static artifact repository (277 files, 80 HTML, 115 JSON)</td>
+</tr>
+<tr><td data-label="Dimension">Archive span</td><td data-label="Repository evidence (2026-12-27)">Daily dated directories from 2026-10-09 through 2026-12-26</td>
+</tr>
+<tr><td data-label="Dimension">Hosting config</td><td data-label="Repository evidence (2026-12-27)">_headers, 404.html, robots.txt, favicon.svg</td>
+</tr>
+<tr><td data-label="Dimension">License / Tests</td><td data-label="Repository evidence (2026-12-27)">No LICENSE file or automated test suite in this output repository</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul><li><strong>Zero runtime backend.</strong> static-shim.js intercepts API calls in the browser and fulfills them from snapshot.json.</li><li><strong>Immutable daily history.</strong> Each dated directory preserves that day&#x27;s index.html and snapshot.json.</li>
+</ul>
+</section>
+<section class="view" id="sec-B">
+<figure id="singularity-atlas-site-fig-workflow">
+<div class="view-head"><span class="view-letter" aria-hidden="true">B</span>
+<div>
+<div class="fig-eyebrow">B · Workflow
+</div>
+<h2>From upstream snapshot export to static CDN delivery and browser rendering
+</h2>
+</div>
+</div>
+<div class="fig-scroll">
+<svg class="fig" viewBox="0 0 1040 272" role="img" aria-labelledby="singularity-atlas-site-fig-workflow-t" xmlns="http://www.w3.org/2000/svg">
+<title id="singularity-atlas-site-fig-workflow-t">Singularity Atlas Site publishing workflow</title>
+
+<desc>Flow from upstream Singularity Atlas export through Git commit and static CDN to visitor browser.</desc>
+
+<defs>
+<marker id="singularity-atlas-site-fig-workflow-arrow-muted" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrowstart-muted" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrow-link" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrowstart-link" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrow-soft" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrowstart-soft" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrow-accent" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#eb6c36"/></marker>
+
+<marker id="singularity-atlas-site-fig-workflow-arrowstart-accent" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#eb6c36"/></marker>
+</defs>
+
+<path d="M208,64 L304,64" fill="none" stroke="#2e5aa8" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-workflow-arrow-link)" stroke-linejoin="round" stroke-linecap="round" data-edge="upstream->repo"/>
+<path d="M472,64 L568,64" fill="none" stroke="#4f5d75" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-workflow-arrow-muted)" stroke-linejoin="round" stroke-linecap="round" data-edge="repo->cdn"/>
+<path d="M736,64 L832,64" fill="none" stroke="#2e5aa8" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-workflow-arrow-link)" stroke-linejoin="round" stroke-linecap="round" data-edge="cdn->browser"/>
+<path d="M916,104 L916,168" fill="none" stroke="#eb6c36" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-workflow-arrow-accent)" stroke-linejoin="round" stroke-linecap="round" data-edge="browser->reader"/>
+<rect x="40" y="24" width="168" height="80" rx="6" fill="#2d3142" fill-opacity="0.03" stroke="#2d3142" stroke-opacity="0.30"/>
+<text x="50" y="50" class="eyebrow" fill="#5c6578">UPSTREAM REPO</text>
+
+<text x="50" y="61" class="name" fill="#2d3142">Singularity Atlas</text>
+
+<text x="50" y="75" class="sub" fill="#4f5d75">Exports live site</text>
+
+<text x="50" y="86.5" class="sub" fill="#4f5d75">Builds snapshot.json</text>
+
+<rect x="304" y="24" width="168" height="80" rx="6" fill="#2d3142" fill-opacity="0.05" stroke="#4f5d75"/>
+<text x="314" y="50" class="eyebrow" fill="#5c6578">1 · GIT REPO</text>
+
+<text x="314" y="61" class="name" fill="#2d3142">Site repository</text>
+
+<text x="314" y="75" class="sub" fill="#4f5d75">Root + YYYY-MM-DD/</text>
+
+<text x="314" y="86.5" class="sub" fill="#4f5d75">_headers + assets</text>
+
+<rect x="568" y="24" width="168" height="80" rx="6" fill="#ffffff" stroke="#2d3142"/>
+<text x="578" y="50" class="eyebrow" fill="#5c6578">2 · STATIC HOST</text>
+
+<text x="578" y="61" class="name" fill="#2d3142">Static CDN</text>
+
+<text x="578" y="75" class="sub" fill="#4f5d75">Serves HTML/JS/JSON</text>
+
+<text x="578" y="86.5" class="sub" fill="#4f5d75">Applies _headers</text>
+
+<rect x="832" y="24" width="168" height="80" rx="6" fill="#eb6c36" fill-opacity="0.10" stroke="#eb6c36"/>
+<text x="842" y="50" class="eyebrow" fill="#5c6578">3 · CLIENT UI</text>
+
+<text x="842" y="61" class="name" fill="#2d3142">Browser shim</text>
+
+<text x="842" y="75" class="sub" fill="#4f5d75">app.js + static-shim</text>
+
+<text x="842" y="86.5" class="sub" fill="#4f5d75">Loads snapshot.json</text>
+
+<rect x="832" y="168" width="168" height="80" rx="6" fill="#4f5d75" fill-opacity="0.10" stroke="#5c6578"/>
+<text x="842" y="194" class="eyebrow" fill="#5c6578">AUDIENCE</text>
+
+<text x="842" y="205" class="name" fill="#2d3142">Public reader</text>
+
+<text x="842" y="219" class="sub" fill="#4f5d75">Explores current &amp;</text>
+
+<text x="842" y="230.5" class="sub" fill="#4f5d75">archived daily views</text>
+
+<rect x="228" y="48" width="53.52" height="14" fill="#f5f5f5"/>
+<text x="254.76" y="58" class="label" fill="#2e5aa8" text-anchor="middle">GIT PUSH</text>
+
+<rect x="500" y="48" width="42.64" height="14" fill="#f5f5f5"/>
+<text x="521.32" y="58" class="label" fill="#4f5d75" text-anchor="middle">DEPLOY</text>
+
+<rect x="748" y="48" width="75.28" height="14" fill="#f5f5f5"/>
+<text x="785.64" y="58" class="label" fill="#2e5aa8" text-anchor="middle">STATIC FILES</text>
+
+<rect x="920" y="128" width="42.64" height="14" fill="#f5f5f5"/>
+<text x="941.32" y="138" class="label" fill="#eb6c36" text-anchor="middle">CHARTS</text>
+</svg>
+
+</div>
+<p class="fig-hint">Swipe sideways to see the full figure.
+</p>
+<div class="legend"><span class="lg-item"><span class="sw" style="background:rgba(45,49,66,0.03);border:1px solid rgba(45,49,66,0.30)"></span>Outside system</span><span class="lg-item"><span class="sw" style="background:rgba(45,49,66,0.05);border:1px solid #4f5d75"></span>Data store</span><span class="lg-item"><span class="sw" style="background:#ffffff;border:1px solid #2d3142"></span>Step</span><span class="lg-item"><span class="sw" style="background:rgba(235,108,54,0.10);border:1px solid #eb6c36"></span>Main output</span><span class="lg-item"><span class="sw" style="background:rgba(79,93,117,0.10);border:1px solid #5c6578"></span>Person</span><span class="lg-item">
+<svg width="22" height="8" aria-hidden="true">
+<line x1="0" y1="4" x2="22" y2="4" stroke="#2e5aa8" stroke-width="1.25"/></svg>
+crosses the system edge</span><span class="lg-item">
+<svg width="22" height="8" aria-hidden="true">
+<line x1="0" y1="4" x2="22" y2="4" stroke="#4f5d75" stroke-width="1.25"/></svg>
+Internal</span><span class="lg-item">
+<svg width="22" height="8" aria-hidden="true">
+<line x1="0" y1="4" x2="22" y2="4" stroke="#eb6c36" stroke-width="1.25"/></svg>
+Key flow</span>
+</div>
+<figcaption>
+<p>No server-side code runs in this repository; static-shim.js adapts the Singularity Atlas frontend to read local JSON files.
+</p>
+</figcaption>
+</figure>
+</section>
+<section class="view" id="sec-C">
+<figure id="singularity-atlas-site-fig-stack">
+<div class="view-head"><span class="view-letter" aria-hidden="true">C</span>
+<div>
+<div class="fig-eyebrow">C · Tech stack
+</div>
+<h2>Pure static HTML, CSS, vanilla JavaScript, and JSON snapshots with no build step
+</h2>
+</div>
+</div>
+<div class="fig-scroll">
+<svg class="fig" viewBox="0 0 1040 340" role="img" aria-labelledby="singularity-atlas-site-fig-stack-t" xmlns="http://www.w3.org/2000/svg">
+<title id="singularity-atlas-site-fig-stack-t">Singularity Atlas Site technology stack</title>
+
+<desc>Static web stack with HTML, CSS, vanilla JS, JSON data, and CDN headers.</desc>
+
+<rect x="24" y="20" width="992" height="92" rx="6" fill="#eb6c36" fill-opacity="0.10" stroke="#eb6c36"/>
+<text x="40" y="46" class="name" fill="#2d3142">Client interface</text>
+
+<text x="40" y="62" class="sub" fill="#4f5d75">Static pages and browser scripts</text>
+
+<rect x="40" y="72" width="164" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="48" y="86" class="key" fill="#2d3142">HTML / CSS 
+<tspan fill="#5c6578">static</tspan></text>
+
+<text x="48" y="97" class="sub" fill="#4f5d75">index.html, 404.html, style.css</text>
+
+<rect x="214" y="72" width="140" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="222" y="86" class="key" fill="#2d3142">app.js 
+<tspan fill="#5c6578">vanilla JS</tspan></text>
+
+<text x="222" y="97" class="sub" fill="#4f5d75">Dashboard rendering</text>
+
+<rect x="364" y="72" width="140" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="372" y="86" class="key" fill="#2d3142">static-shim.js 
+<tspan fill="#5c6578">JS</tspan></text>
+
+<text x="372" y="97" class="sub" fill="#4f5d75">JSON-backed API shim</text>
+
+<rect x="24" y="124" width="992" height="92" rx="6" fill="#2d3142" fill-opacity="0.05" stroke="#4f5d75"/>
+<text x="40" y="150" class="name" fill="#2d3142">Snapshot data</text>
+
+<text x="40" y="166" class="sub" fill="#4f5d75">Latest and daily historical JSON</text>
+
+<rect x="40" y="176" width="155" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="48" y="190" class="key" fill="#2d3142">snapshot.json 
+<tspan fill="#5c6578">daily</tspan></text>
+
+<text x="48" y="201" class="sub" fill="#4f5d75">Latest atlas state</text>
+
+<rect x="205" y="176" width="155" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="213" y="190" class="key" fill="#2d3142">YYYY-MM-DD/ 
+<tspan fill="#5c6578">80 days</tspan></text>
+
+<text x="213" y="201" class="sub" fill="#4f5d75">Dated HTML + JSON archive</text>
+
+<rect x="370" y="176" width="169" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="378" y="190" class="key" fill="#2d3142">data/ &amp; board/ 
+<tspan fill="#5c6578">static</tspan></text>
+
+<text x="378" y="201" class="sub" fill="#4f5d75">Supporting datasets</text>
+
+<rect x="24" y="228" width="992" height="92" rx="6" fill="#2d3142" fill-opacity="0.03" stroke="#2d3142" stroke-opacity="0.30"/>
+<text x="40" y="254" class="name" fill="#2d3142">Hosting config</text>
+
+<text x="40" y="270" class="sub" fill="#4f5d75">Static CDN metadata</text>
+
+<rect x="40" y="280" width="126" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="48" y="294" class="key" fill="#2d3142">_headers 
+<tspan fill="#5c6578">static</tspan></text>
+
+<text x="48" y="305" class="sub" fill="#4f5d75">HTTP security headers</text>
+
+<rect x="176" y="280" width="140" height="30" rx="4" fill="#ffffff" stroke="rgba(45,49,66,0.28)"/>
+<text x="184" y="294" class="key" fill="#2d3142">robots.txt 
+<tspan fill="#5c6578">static</tspan></text>
+
+<text x="184" y="305" class="sub" fill="#4f5d75">Crawler rules</text>
+</svg>
+
+</div>
+<p class="fig-hint">Swipe sideways to see the full figure.
+</p>
+<figcaption>
+<p>No package.json, pyproject.toml, or bundler exists in this repository as of 2026-12-27.
+</p>
+</figcaption>
+</figure>
+</section>
+<section class="view auth" id="sec-D">
+<div class="view-head"><span class="view-letter" aria-hidden="true">D</span>
+<div>
+<div class="fig-eyebrow">D · Authentication
+</div>
+<h2>Public read-only static site; write access is governed solely by Git repository permissions
+</h2>
+</div>
+</div>
+<p>The published site serves public read-only static assets with no sign-in, cookies, or user accounts. Only automated or operator pushes to the GitHub repository can update published snapshots.
+</p>
+<div class="table-wrap">
+<table class="grid-table">
+<thead>
+<tr><th scope="col">Method</th><th scope="col">Used by</th><th scope="col">How it works</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Method">None (public HTTP)</td><td data-label="Used by">Website visitors</td><td data-label="How it works">Reads static HTML, JS, CSS, and snapshot.json over HTTPS with _headers security headers.</td>
+</tr>
+<tr><td data-label="Method">Git push auth</td><td data-label="Used by">Upstream publisher</td><td data-label="How it works">Commits exported snapshots to main; enforced by GitHub repository permissions.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul><li><strong>What is enforced.</strong> Static-only surface eliminates server-side credential handling; _headers sets HTTP response headers.</li><li><strong>What is missing.</strong> No CI verification workflow in this repo before snapshot commits land on main.</li>
+</ul>
+</section>
+<section class="view" id="sec-E">
+<figure id="singularity-atlas-site-fig-dfd">
+<div class="view-head"><span class="view-letter" aria-hidden="true">E</span>
+<div>
+<div class="fig-eyebrow">E · Data flow (DFD level 0)
+</div>
+<h2>Context diagram: upstream snapshot publisher in, public web reader out
+</h2>
+</div>
+</div>
+<div class="fig-scroll">
+<svg class="fig" viewBox="0 0 1040 272" role="img" aria-labelledby="singularity-atlas-site-fig-dfd-t" xmlns="http://www.w3.org/2000/svg">
+<title id="singularity-atlas-site-fig-dfd-t">Singularity Atlas Site level 0 data flow diagram</title>
+
+<desc>System boundary with upstream generator pushing snapshots and public readers loading static pages.</desc>
+
+<defs>
+<marker id="singularity-atlas-site-fig-dfd-arrow-muted" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrowstart-muted" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrow-link" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrowstart-link" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrow-soft" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrowstart-soft" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrow-accent" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#eb6c36"/></marker>
+
+<marker id="singularity-atlas-site-fig-dfd-arrowstart-accent" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#eb6c36"/></marker>
+</defs>
+
+<path d="M248,208 L416,208" fill="none" stroke="#2e5aa8" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-dfd-arrow-link)" stroke-linejoin="round" stroke-linecap="round" data-edge="pub->sys"/>
+<path d="M624,208 L792,208" fill="none" stroke="#2e5aa8" stroke-width="1.25" marker-end="url(#singularity-atlas-site-fig-dfd-arrow-link)" stroke-linejoin="round" stroke-linecap="round" data-edge="sys->reader"/>
+<rect x="40" y="168" width="208" height="80" rx="6" fill="#2d3142" fill-opacity="0.03" stroke="#2d3142" stroke-opacity="0.30"/>
+<text x="50" y="194" class="eyebrow" fill="#5c6578">PUBLISHER</text>
+
+<text x="50" y="205" class="name" fill="#2d3142">Atlas exporter</text>
+
+<text x="50" y="219" class="sub" fill="#4f5d75">Daily snapshot commits</text>
+
+<text x="50" y="230.5" class="sub" fill="#4f5d75">from singularity-atlas</text>
+
+<rect x="416" y="168" width="208" height="80" rx="6" fill="#eb6c36" fill-opacity="0.10" stroke="#eb6c36"/>
+<text x="426" y="194" class="eyebrow" fill="#5c6578">PROCESS 0</text>
+
+<text x="426" y="205" class="name" fill="#2d3142">Atlas Static Site</text>
+
+<text x="426" y="219" class="sub" fill="#4f5d75">Static HTML/JS/JSON</text>
+
+<text x="426" y="230.5" class="sub" fill="#4f5d75">Dated archive tree</text>
+
+<rect x="792" y="168" width="208" height="80" rx="6" fill="#4f5d75" fill-opacity="0.10" stroke="#5c6578"/>
+<text x="802" y="194" class="eyebrow" fill="#5c6578">VISITOR</text>
+
+<text x="802" y="205" class="name" fill="#2d3142">Public reader</text>
+
+<text x="802" y="219" class="sub" fill="#4f5d75">Views live &amp; past</text>
+
+<text x="802" y="230.5" class="sub" fill="#4f5d75">snapshots in browser</text>
+
+<rect x="304" y="192" width="58.96" height="14" fill="#f5f5f5"/>
+<text x="333.48" y="202" class="label" fill="#2e5aa8" text-anchor="middle">SNAPSHOTS</text>
+
+<rect x="672" y="192" width="69.84" height="14" fill="#f5f5f5"/>
+<text x="706.92" y="202" class="label" fill="#2e5aa8" text-anchor="middle">HTML / JSON</text>
+</svg>
+
+</div>
+<p class="fig-hint">Swipe sideways to see the full figure.
+</p>
+<div class="legend"><span class="lg-item"><span class="sw" style="background:rgba(45,49,66,0.03);border:1px solid rgba(45,49,66,0.30)"></span>Outside system</span><span class="lg-item"><span class="sw" style="background:rgba(235,108,54,0.10);border:1px solid #eb6c36"></span>Main output</span><span class="lg-item"><span class="sw" style="background:rgba(79,93,117,0.10);border:1px solid #5c6578"></span>Person</span><span class="lg-item">
+<svg width="22" height="8" aria-hidden="true">
+<line x1="0" y1="4" x2="22" y2="4" stroke="#2e5aa8" stroke-width="1.25"/></svg>
+crosses the system edge</span>
+</div>
+<figcaption>
+<p>Single-direction publication flow from the upstream exporter to public readers.
+</p>
+</figcaption>
+</figure>
+</section>
+<section class="view" id="sec-F">
+<figure id="singularity-atlas-site-fig-erd">
+<div class="view-head"><span class="view-letter" aria-hidden="true">F</span>
+<div>
+<div class="fig-eyebrow">F · Records (ERD level 0)
+</div>
+<h2>Static file records: root bundle, dated archive folders, and shared assets
+</h2>
+</div>
+</div>
+<div class="fig-scroll">
+<svg class="fig" viewBox="0 0 1040 272" role="img" aria-labelledby="singularity-atlas-site-fig-erd-t" xmlns="http://www.w3.org/2000/svg">
+<title id="singularity-atlas-site-fig-erd-t">Singularity Atlas Site level 0 entity-relationship diagram</title>
+
+<desc>Crow&#x27;s-foot diagram of SiteBundle, DailyArchive, SnapshotJSON, and StaticAsset.</desc>
+
+<defs>
+<marker id="singularity-atlas-site-fig-erd-arrow-muted" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrowstart-muted" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#4f5d75"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrow-link" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrowstart-link" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#2e5aa8"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrow-soft" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrowstart-soft" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#5c6578"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrow-accent" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0,1 L10,5 L0,9 z" fill="#eb6c36"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-arrowstart-accent" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,1 L0,5 L10,9 z" fill="#eb6c36"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-end-one" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-end-zero_one" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M12,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/>
+<circle cx="5" cy="6" r="3.5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-end-many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M4,6 L16,0 M4,6 L16,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-end-one_many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M10,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M2,6 L10,0 M2,6 L10,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-end-zero_many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<circle cx="4" cy="6" r="3.5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M12,6 L4,0 M12,6 L4,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-start-one" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M6,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-start-zero_one" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M4,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/>
+<circle cx="11" cy="6" r="3.5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-start-many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M12,6 L0,0 M12,6 L0,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-start-one_many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M6,0 V12" fill="none" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M14,6 L6,0 M14,6 L6,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+
+<marker id="singularity-atlas-site-fig-erd-erd-start-zero_many" viewBox="0 0 16 12" markerWidth="20" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+<circle cx="12" cy="6" r="3.5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M4,6 L12,0 M4,6 L12,12" fill="none" stroke="#4f5d75" stroke-width="1.25"/></marker>
+</defs>
+
+<path d="M248,64 L416,64" fill="none" stroke="#4f5d75" stroke-width="1.25" marker-start="url(#singularity-atlas-site-fig-erd-erd-start-one)" marker-end="url(#singularity-atlas-site-fig-erd-erd-end-zero_many)" stroke-linejoin="round" stroke-linecap="round" data-edge="site->day"/>
+<path d="M624,64 L792,64" fill="none" stroke="#4f5d75" stroke-width="1.25" marker-start="url(#singularity-atlas-site-fig-erd-erd-start-one)" marker-end="url(#singularity-atlas-site-fig-erd-erd-end-one)" stroke-linejoin="round" stroke-linecap="round" data-edge="day->snap"/>
+<path d="M144,104 L144,168" fill="none" stroke="#4f5d75" stroke-width="1.25" marker-start="url(#singularity-atlas-site-fig-erd-erd-start-one)" marker-end="url(#singularity-atlas-site-fig-erd-erd-end-one_many)" stroke-linejoin="round" stroke-linecap="round" data-edge="site->asset"/>
+<rect x="40" y="24" width="208" height="80" rx="6" fill="#eb6c36" fill-opacity="0.10" stroke="#eb6c36"/>
+<text x="50" y="50" class="eyebrow" fill="#5c6578">RECORD</text>
+
+<text x="50" y="61" class="name" fill="#2d3142">SiteBundle</text>
+
+<text x="50" y="75" class="key" fill="#2d3142">index.html, _headers</text>
+
+<text x="50" y="86.5" class="sub" fill="#4f5d75">Root live publication</text>
+
+<rect x="416" y="24" width="208" height="80" rx="6" fill="#2d3142" fill-opacity="0.05" stroke="#4f5d75"/>
+<text x="426" y="50" class="eyebrow" fill="#5c6578">RECORD</text>
+
+<text x="426" y="61" class="name" fill="#2d3142">DailyArchive</text>
+
+<text x="426" y="75" class="key" fill="#2d3142">date_dir, index.html</text>
+
+<text x="426" y="86.5" class="sub" fill="#4f5d75">YYYY-MM-DD/ folder</text>
+
+<rect x="792" y="24" width="208" height="80" rx="6" fill="#2d3142" fill-opacity="0.05" stroke="#4f5d75"/>
+<text x="802" y="50" class="eyebrow" fill="#5c6578">RECORD</text>
+
+<text x="802" y="61" class="name" fill="#2d3142">SnapshotJSON</text>
+
+<text x="802" y="75" class="key" fill="#2d3142">snapshot.json</text>
+
+<text x="802" y="86.5" class="sub" fill="#4f5d75">Serialized atlas state</text>
+
+<rect x="40" y="168" width="208" height="80" rx="6" fill="#2d3142" fill-opacity="0.05" stroke="#4f5d75"/>
+<text x="50" y="194" class="eyebrow" fill="#5c6578">RECORD</text>
+
+<text x="50" y="205" class="name" fill="#2d3142">StaticAsset</text>
+
+<text x="50" y="219" class="key" fill="#2d3142">app.js, style.css</text>
+
+<text x="50" y="230.5" class="sub" fill="#4f5d75">Shared frontend files</text>
+
+<rect x="304" y="48" width="53.52" height="14" fill="#f5f5f5"/>
+<text x="330.76" y="58" class="label" fill="#4f5d75" text-anchor="middle">LINKS TO</text>
+
+<rect x="680" y="48" width="53.52" height="14" fill="#f5f5f5"/>
+<text x="706.76" y="58" class="label" fill="#4f5d75" text-anchor="middle">CONTAINS</text>
+
+<rect x="148" y="128" width="42.64" height="14" fill="#f5f5f5"/>
+<text x="169.32" y="138" class="label" fill="#4f5d75" text-anchor="middle">SERVES</text>
+</svg>
+
+</div>
+<p class="fig-hint">Swipe sideways to see the full figure.
+</p>
+<div class="legend"><span class="lg-item"><span class="sw" style="background:rgba(235,108,54,0.10);border:1px solid #eb6c36"></span>Main output</span><span class="lg-item"><span class="sw" style="background:rgba(45,49,66,0.05);border:1px solid #4f5d75"></span>Data store</span><span class="lg-item">
+<svg width="22" height="8" aria-hidden="true">
+<line x1="0" y1="4" x2="22" y2="4" stroke="#4f5d75" stroke-width="1.25"/></svg>
+Internal</span><span class="lg-item">
+<svg width="28" height="12" aria-hidden="true">
+<line x1="0" y1="6" x2="12" y2="6" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M16,6 L28,1 M16,6 L28,11" fill="none" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M12,1 V11" fill="none" stroke="#4f5d75" stroke-width="1.25"/></svg>
+Crow's foot: one / many</span><span class="lg-item">
+<svg width="28" height="12" aria-hidden="true">
+<circle cx="6" cy="6" r="3.5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.25"/>
+<path d="M14,1 V11" fill="none" stroke="#4f5d75" stroke-width="1.25"/></svg>
+Circle: optional</span>
+</div>
+<figcaption>
+<p>File-based schema reflecting the directory layout of sw30labs/singularity-atlas-site on 2026-12-27.
+</p>
+</figcaption>
+</figure>
+</section>
+<section class="view appendix" id="sec-G">
+<div class="view-head"><span class="view-letter" aria-hidden="true">G</span>
+<div>
+<div class="fig-eyebrow">G · Framework
+</div>
+<h2>No-build static publishing with client-side JSON shimming
+</h2>
+</div>
+</div>
+<p>Rather than running a web framework or static site generator, this repository pairs the vanilla JS frontend from Singularity Atlas with static-shim.js so any static CDN can serve both the live view and 80+ daily historical snapshots.
+</p>
+</section>
+<footer>
+<p><strong>Sources.</strong> sw30labs/singularity-atlas-site commit 9149a91 (2026-12-27): root directory, app.js, static-shim.js, _headers.
+</p>
+<p><a href="https://github.com/sw30labs/singularity-atlas-site">Repository on GitHub</a> · <a href="https://github.com/sw30labs/singularity-atlas">Upstream generator repo</a>
+</p>
+<p>2026-12-27
+</p>
+</footer>
+</main>
+</body>
+</html>
