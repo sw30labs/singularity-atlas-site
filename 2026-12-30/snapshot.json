@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-30T12:23:03.819542+00:00",
-  "generated_et": "2026-12-30 07:23 EST",
+  "generated_utc": "2026-12-30T12:26:14.971019+00:00",
+  "generated_et": "2026-12-30 07:26 EST",
   "si": 71.5,
   "epoch": "Singularity",
   "n_stories_24h": 105,
@@ -166,7 +166,7 @@
     "gdelt-ai": {
       "ok": true,
       "items": 40,
-      "last_fetch": "2026-12-30T12:08:11.512101+00:00",
+      "last_fetch": "2026-12-30T12:23:12.845099+00:00",
       "error": null
     }
   },
@@ -310,8 +310,8 @@
   "last_ingest": {
     "stats": {
       "fetched": 309,
-      "new": 1,
-      "persisted": 1,
+      "new": 0,
+      "persisted": 0,
       "launches_retired": 0
     },
     "si": 71.5,
