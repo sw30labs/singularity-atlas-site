@@ -1,0 +1,330 @@
+{
+  "generated_utc": "2027-01-02T12:00:07.307624+00:00",
+  "generated_et": "2027-01-02 07:00 EST",
+  "si": 71.5,
+  "epoch": "Singularity",
+  "n_stories_24h": 8,
+  "countdown": {
+    "days": 6573,
+    "years": 18.0,
+    "target": "2045-01-01"
+  },
+  "milestone": {
+    "gate": 67,
+    "name": "Singularity",
+    "first_confirmed": "2026-09-17",
+    "status": "confirmed"
+  },
+  "vectors": {
+    "capability": {
+      "label": "Capability",
+      "score": 8.5,
+      "blurb": "Frontier models, benchmarks, reasoning",
+      "color": "#00e5ff"
+    },
+    "compute": {
+      "label": "Compute",
+      "score": 7.8,
+      "blurb": "Chips, fabs, datacenters, energy",
+      "color": "#ff6d00"
+    },
+    "capital": {
+      "label": "Capital",
+      "score": 20.1,
+      "blurb": "Funding, valuations, revenue, M&A",
+      "color": "#ffd600"
+    },
+    "embodiment": {
+      "label": "Embodiment",
+      "score": 0.0,
+      "blurb": "Robots, humanoids, drones, autonomy",
+      "color": "#00e676"
+    },
+    "agency": {
+      "label": "Agency",
+      "score": 0.0,
+      "blurb": "Agents, tool use, open weights, self-improvement",
+      "color": "#d500f9"
+    },
+    "security": {
+      "label": "Security",
+      "score": 7.8,
+      "blurb": "Safety, alignment, cyber, regulation",
+      "color": "#ff1744"
+    },
+    "space": {
+      "label": "Space",
+      "score": 30.9,
+      "blurb": "Launches, orbital compute, the frontier up",
+      "color": "#2979ff"
+    },
+    "culture": {
+      "label": "Culture",
+      "score": 20.1,
+      "blurb": "Society metabolizing the change",
+      "color": "#ffab91"
+    }
+  },
+  "graph": {
+    "stories": 1363,
+    "entities": 102,
+    "briefs": 10,
+    "edges": 4170
+  },
+  "brief": {
+    "date": "2027-01-02",
+    "model": "heuristic",
+    "n_items": 8,
+    "text": "# Welcome to January 2, 2027\n\nThe Singularity Index reads **71.5/100** \u2014 Singularity. In the Singularity since 2026-09-17. 8 signals crossed the wire in the last cycle.\n\n[Falcon 9 Block 5 | Amazon Leo (LF-05) \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) \u2014 *The Verge AI* \u00b7 capital, capability, culture\n\n[Falcon 9 Block 5 | USSF-494 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | USSF-xxx (\"R-10\") \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Falcon 9 Block 5 | NROL-159 \u2014 SpaceX](https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/?format=json) \u2014 *Launch Library* \u00b7 space\n\n[Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) \u2014 *The Verge AI* \u00b7 compute, capital, security, culture\n\n[Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) \u2014 *The Verge AI* \u00b7 capital, culture\n\n[H3-30 | IGS Optical Time Diversification 1 \u2014 Mitsubishi Heavy Industries](https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/?format=api) \u2014 *Launch Library* \u00b7 space\n\n\n*Heuristic edition \u2014 local LLM offline.*",
+    "created_at": "2027-01-02T00:11:36.226043+00:00"
+  },
+  "feeds": {
+    "verge-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2027-01-02T11:56:18.347033+00:00",
+      "error": null
+    },
+    "arxiv-cs-lg": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2027-01-02T11:56:18.434230+00:00",
+      "error": null
+    },
+    "arxiv-cs-ai": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2027-01-02T11:56:18.363472+00:00",
+      "error": null
+    },
+    "launches": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2027-01-02T11:56:18.490395+00:00",
+      "error": null
+    },
+    "ars": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2027-01-02T11:56:18.666719+00:00",
+      "error": null
+    },
+    "arxiv-cs-cl": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2027-01-02T11:56:18.474240+00:00",
+      "error": null
+    },
+    "mit-tr-ai": {
+      "ok": true,
+      "items": 10,
+      "last_fetch": "2027-01-02T11:56:18.388523+00:00",
+      "error": null
+    },
+    "interconnects": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2027-01-02T11:56:18.717237+00:00",
+      "error": null
+    },
+    "import-ai": {
+      "ok": true,
+      "items": 20,
+      "last_fetch": "2027-01-02T11:56:18.757467+00:00",
+      "error": null
+    },
+    "openai": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2027-01-02T11:56:18.656106+00:00",
+      "error": null
+    },
+    "deepmind": {
+      "ok": true,
+      "items": 25,
+      "last_fetch": "2027-01-02T11:56:18.485881+00:00",
+      "error": null
+    },
+    "venturebeat-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2027-01-02T11:56:18.489014+00:00",
+      "error": "temporarily unavailable"
+    },
+    "arxiv-cs-ro": {
+      "ok": true,
+      "items": 12,
+      "last_fetch": "2027-01-02T11:56:18.355129+00:00",
+      "error": null
+    },
+    "hn-ai": {
+      "ok": true,
+      "items": 71,
+      "last_fetch": "2027-01-02T11:56:20.155995+00:00",
+      "error": null
+    },
+    "gdelt-ai": {
+      "ok": false,
+      "items": 0,
+      "last_fetch": "2027-01-02T11:56:55.086951+00:00",
+      "error": "temporarily unavailable"
+    }
+  },
+  "convergence": [
+    {
+      "name": "World Models",
+      "type": "tech",
+      "vecs": [
+        "capability",
+        "agency",
+        "compute",
+        "embodiment",
+        "capital"
+      ],
+      "stories": 7,
+      "heat": 47.248
+    },
+    {
+      "name": "Google",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "capability",
+        "culture",
+        "security",
+        "space"
+      ],
+      "stories": 2,
+      "heat": 18.787
+    },
+    {
+      "name": "DeepSeek",
+      "type": "org",
+      "vecs": [
+        "agency",
+        "capital",
+        "embodiment",
+        "compute",
+        "capability"
+      ],
+      "stories": 1,
+      "heat": 14.719999999999999
+    },
+    {
+      "name": "Meta",
+      "type": "org",
+      "vecs": [
+        "compute",
+        "capital",
+        "culture",
+        "capability",
+        "agency"
+      ],
+      "stories": 2,
+      "heat": 13.597
+    },
+    {
+      "name": "Transformer",
+      "type": "tech",
+      "vecs": [
+        "capability",
+        "agency",
+        "embodiment",
+        "capital"
+      ],
+      "stories": 7,
+      "heat": 28.248000000000005
+    },
+    {
+      "name": "Gemini",
+      "type": "model",
+      "vecs": [
+        "capital",
+        "capability",
+        "culture",
+        "security"
+      ],
+      "stories": 1,
+      "heat": 11.332
+    },
+    {
+      "name": "Qwen",
+      "type": "model",
+      "vecs": [
+        "agency",
+        "capability",
+        "security"
+      ],
+      "stories": 3,
+      "heat": 19.262999999999998
+    },
+    {
+      "name": "NVIDIA",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "compute",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 8.832
+    },
+    {
+      "name": "CoreWeave",
+      "type": "org",
+      "vecs": [
+        "culture",
+        "compute",
+        "capital"
+      ],
+      "stories": 1,
+      "heat": 8.832
+    },
+    {
+      "name": "Anthropic",
+      "type": "org",
+      "vecs": [
+        "capital",
+        "capability",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.124
+    },
+    {
+      "name": "Claude",
+      "type": "model",
+      "vecs": [
+        "capital",
+        "capability",
+        "culture"
+      ],
+      "stories": 1,
+      "heat": 8.124
+    },
+    {
+      "name": "NASA",
+      "type": "org",
+      "vecs": [
+        "embodiment",
+        "space"
+      ],
+      "stories": 2,
+      "heat": 8.765
+    }
+  ],
+  "last_ingest": {
+    "stats": {
+      "fetched": 269,
+      "new": 0,
+      "persisted": 0,
+      "launches_retired": 0
+    },
+    "si": 71.5,
+    "brief_model": null,
+    "errors": [
+      "venturebeat-ai: temporarily unavailable",
+      "gdelt-ai: temporarily unavailable"
+    ]
+  }
+}
